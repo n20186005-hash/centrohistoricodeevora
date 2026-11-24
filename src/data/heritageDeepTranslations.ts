@@ -79,8 +79,886 @@ const details: Record<Language, Record<string, Entry>> = {
   },
 };
 
+const additionalDetails: Record<Language, Record<string, DeepFields>> = {
+  "en": {
+    "teatro-garcia-de-resende": {
+      "observe": [
+        "From the stalls, the tiers of boxes frame the audience as part of the spectacle.",
+        "Scenic artist Luigi Manini contributed to the painted stage curtain."
+      ],
+      "management": "Centro Dramático de Évora (CENDREV) manages the theatre. Check its programme to distinguish public visits from rehearsals and performances.",
+      "route": [
+        "Walk from Praça do Giraldo up Rua Nova to the theatre square.",
+        "Follow the frontage to the box office and check whether your performance or visit includes the auditorium."
+      ],
+      "photography": "Photograph from permitted spaces and ask before photographing interiors.",
+      "access": "Praça Joaquim António de Aguiar, Évora, Portugal",
+      "hours": "Check the scheduled session with the organiser.",
+      "price": "Ask the organiser for the price of the specific session.",
+      "faq": [
+        {
+          "question": "Does an open box office mean I can enter the hall?",
+          "answer": "Ask at the box office first. Ticket sales can take place while the auditorium is closed."
+        },
+        {
+          "question": "Where should I start the walk?",
+          "answer": "Walk from Praça do Giraldo up Rua Nova to the theatre square."
+        },
+        {
+          "question": "What deserves a closer look?",
+          "answer": "From the stalls, the tiers of boxes frame the audience as part of the spectacle. Scenic artist Luigi Manini contributed to the painted stage curtain."
+        }
+      ]
+    },
+    "museu-do-relogio": {
+      "observe": [
+        "Compare a pocket watch with a clock designed for a room.",
+        "Look for the winding point, the position of the dial and the case that protects the movement."
+      ],
+      "management": "Museu do Relógio runs the collection and works with watchmakers on repairs. Check the opening hours specifically for its Évora branch.",
+      "route": [
+        "From Praça do Giraldo turn into Rua de Serpa Pinto and stop at number 6.",
+        "Find the museum entrance in Palácio do Barrocal and follow the display cases inside."
+      ],
+      "photography": "Photograph from permitted spaces and ask before photographing interiors.",
+      "access": "Rua de Serpa Pinto 6, 7000-505, Évora, Portugal",
+      "hours": "Check with the institution before travelling.",
+      "price": "Check admission conditions at the entrance.",
+      "faq": [
+        {
+          "question": "Do the Serpa and Évora branches share an entrance?",
+          "answer": "They are in different towns. Check the branch named on the booking before you travel."
+        },
+        {
+          "question": "Where should I start the walk?",
+          "answer": "From Praça do Giraldo turn into Rua de Serpa Pinto and stop at number 6."
+        },
+        {
+          "question": "What deserves a closer look?",
+          "answer": "Compare a pocket watch with a clock designed for a room. Look for the winding point, the position of the dial and the case that protects the movement."
+        }
+      ]
+    },
+    "biblioteca-publica-de-evora": {
+      "observe": [
+        "Notice how desks and shelving relate in a working reading room.",
+        "Many holdings must be requested through the catalogue and will never be on an open display shelf."
+      ],
+      "management": "Part of the National Library of Portugal, Évora Public Library handles reader registration and supervised access to rare material.",
+      "route": [
+        "Cross Largo do Conde de Vila Flor from the Roman Temple towards the library.",
+        "At reception ask which spaces serve readers, exhibitions or special collections."
+      ],
+      "photography": "Photograph from permitted spaces and ask before photographing interiors.",
+      "access": "Largo do Conde de Vila Flor, Évora, Portugal",
+      "hours": "Check with the institution before travelling.",
+      "price": "Check admission conditions at the entrance.",
+      "faq": [
+        {
+          "question": "Can I browse an incunable on an open shelf?",
+          "answer": "Ask about the particular volume. Conservation may require permission or consultation of a digital copy."
+        },
+        {
+          "question": "Where should I start the walk?",
+          "answer": "Cross Largo do Conde de Vila Flor from the Roman Temple towards the library."
+        },
+        {
+          "question": "What deserves a closer look?",
+          "answer": "Notice how desks and shelving relate in a working reading room. Many holdings must be requested through the catalogue and will never be on an open display shelf."
+        }
+      ]
+    },
+    "palacio-barahona": {
+      "observe": [
+        "Compare the window scale and arrangement of floors with the neighbouring houses.",
+        "Step back across the square to see the full elevation."
+      ],
+      "management": "The Évora Court of Appeal occupies the palace. The municipality names Fidelidade as the owner. Judicial access and heritage visits have different arrangements.",
+      "route": [
+        "From Praça do Giraldo follow Rua da República downhill to numbers 141–143.",
+        "Stop opposite the court frontage, leaving its steps and doors clear."
+      ],
+      "photography": "Photograph from permitted spaces and ask before photographing interiors.",
+      "access": "Rua da República 141–143, Évora, Portugal",
+      "hours": "View the exterior from public space and check permission before entering.",
+      "price": "Viewing from the public street is free.",
+      "faq": [
+        {
+          "question": "Must I enter the court to see the palace?",
+          "answer": "The elevation is visible from the square. Only count on interior access for an expressly authorised visit."
+        },
+        {
+          "question": "Where should I start the walk?",
+          "answer": "From Praça do Giraldo follow Rua da República downhill to numbers 141–143."
+        },
+        {
+          "question": "What deserves a closer look?",
+          "answer": "Compare the window scale and arrangement of floors with the neighbouring houses. Step back across the square to see the full elevation."
+        }
+      ]
+    },
+    "igreja-e-convento-de-santa-clara": {
+      "observe": [
+        "Find the Franciscan emblems on the granite doorways and the open brick latticework of the towers.",
+        "Their airy pattern contrasts with the solid walls of the enclosure."
+      ],
+      "management": "The former convent houses Escola Básica de Santa Clara. The school controls access to its grounds; church access is separate from the school day.",
+      "route": [
+        "Walk west from Praça do Giraldo along Rua de Serpa Pinto to number 107.",
+        "View the portals from the pavement and follow only the public perimeter."
+      ],
+      "photography": "Photograph from permitted spaces and ask before photographing interiors.",
+      "access": "Rua de Serpa Pinto 107, 7000-537, Évora, Portugal",
+      "hours": "View the exterior from public space and check permission before entering.",
+      "price": "Viewing from the public street is free.",
+      "faq": [
+        {
+          "question": "Is the cloister a public shortcut?",
+          "answer": "Stay out of the school grounds. You can see the church exterior without crossing the school."
+        },
+        {
+          "question": "Where should I start the walk?",
+          "answer": "Walk west from Praça do Giraldo along Rua de Serpa Pinto to number 107."
+        },
+        {
+          "question": "What deserves a closer look?",
+          "answer": "Find the Franciscan emblems on the granite doorways and the open brick latticework of the towers. Their airy pattern contrasts with the solid walls of the enclosure."
+        }
+      ]
+    },
+    "igreja-do-salvador-do-mundo": {
+      "observe": [
+        "Compare the modern street line with the surviving medieval tower and small cloister.",
+        "Inside the church, when accessible, tiled altar fronts evoke Indo-Portuguese textiles."
+      ],
+      "management": "The municipality records the complex and directs heritage enquiries to Alentejo's cultural services. Check at the church before relying on interior access.",
+      "route": [
+        "Start at the town hall on Praça do Sertório and find the Salvador church.",
+        "Continue to Rua da Olivença and locate the post office to understand how much convent space disappeared."
+      ],
+      "photography": "Photograph from permitted spaces and ask before photographing interiors.",
+      "access": "Rua do Salvador 2, 7000-509, Évora, Portugal",
+      "hours": "View the exterior from public space and check permission before entering.",
+      "price": "Viewing from the public street is free.",
+      "faq": [
+        {
+          "question": "Why are the post offices on this walk?",
+          "answer": "The new street and post office occupied convent space after the twentieth-century demolitions."
+        },
+        {
+          "question": "Where should I start the walk?",
+          "answer": "Start at the town hall on Praça do Sertório and find the Salvador church."
+        },
+        {
+          "question": "What deserves a closer look?",
+          "answer": "Compare the modern street line with the surviving medieval tower and small cloister. Inside the church, when accessible, tiled altar fronts evoke Indo-Portuguese textiles."
+        }
+      ]
+    },
+    "igreja-de-sao-tiago": {
+      "observe": [
+        "Find the mounted saint above the doorway between the towers.",
+        "A station of the cross dated 1722 draws the eye around the side to the route of a procession."
+      ],
+      "management": "The municipal inventory records its former parish and collegiate roles. The church sets arrangements for worship and permission for photography inside.",
+      "route": [
+        "From Largo do Conde de Vila Flor follow the streets to Largo de S. Tiago.",
+        "Step back to read the pediment and follow the side wall along the pavement to the station of the cross."
+      ],
+      "photography": "Photograph from permitted spaces and ask before photographing interiors.",
+      "access": "Largo de S. Tiago, 7000-509, Évora, Portugal",
+      "hours": "View the exterior from public space and check permission before entering.",
+      "price": "Viewing from the public street is free.",
+      "faq": [
+        {
+          "question": "Where is the station of the cross?",
+          "answer": "Look on the side wall. The mounted figure of James is elsewhere, above the front portal."
+        },
+        {
+          "question": "Where should I start the walk?",
+          "answer": "From Largo do Conde de Vila Flor follow the streets to Largo de S. Tiago."
+        },
+        {
+          "question": "What deserves a closer look?",
+          "answer": "Find the mounted saint above the doorway between the towers. A station of the cross dated 1722 draws the eye around the side to the route of a procession."
+        }
+      ]
+    },
+    "igreja-de-sao-mamede": {
+      "observe": [
+        "In the nave, distinguish repeating carpet-like tile patterns from the other painted motifs.",
+        "Look up to the ribbed vault, painted in 1691."
+      ],
+      "management": "São Mamede parish uses the church for worship. Interior access depends on the church being open and the parish service schedule.",
+      "route": [
+        "Walk from the Mouraria quarter towards the signs for Rua das Alcaçarias 1.",
+        "View the setting from the square and, when the door is open, follow the nave to see the vault."
+      ],
+      "photography": "Photograph from permitted spaces and ask before photographing interiors.",
+      "access": "Rua das Alcaçarias 1, 7000-138, Évora, Portugal",
+      "hours": "View the exterior from public space and check permission before entering.",
+      "price": "Viewing from the public street is free.",
+      "faq": [
+        {
+          "question": "Are the tiles and painted vault medieval?",
+          "answer": "The foundation is medieval, but the decoration described here belongs to the seventeenth century."
+        },
+        {
+          "question": "Where should I start the walk?",
+          "answer": "Walk from the Mouraria quarter towards the signs for Rua das Alcaçarias 1."
+        },
+        {
+          "question": "What deserves a closer look?",
+          "answer": "In the nave, distinguish repeating carpet-like tile patterns from the other painted motifs. Look up to the ribbed vault, painted in 1691."
+        }
+      ]
+    },
+    "convento-dos-remedios": {
+      "observe": [
+        "Distinguish the church, cultural spaces and cemetery.",
+        "Its position beyond the defences helps explain why fighting reached the convent in 1663."
+      ],
+      "management": "Évora municipality restored the complex for archaeology services and exhibitions. Eborae Mvsica runs musical activities in the former church.",
+      "route": [
+        "Leave the walled city at Porta de Alconchel and use the pedestrian crossing towards Avenida de São Sebastião.",
+        "Follow the signed convent entrance and check the posted programme for exhibitions or concerts."
+      ],
+      "photography": "Photograph from permitted spaces and ask before photographing interiors.",
+      "access": "Avenida de São Sebastião, Évora, Portugal",
+      "hours": "Check with the institution before travelling.",
+      "price": "Check admission conditions at the entrance.",
+      "faq": [
+        {
+          "question": "Does the cemetery share a concert entrance?",
+          "answer": "Use the entrance indicated by the organiser. The cemetery is a separate space for quiet visits."
+        },
+        {
+          "question": "Where should I start the walk?",
+          "answer": "Leave the walled city at Porta de Alconchel and use the pedestrian crossing towards Avenida de São Sebastião."
+        },
+        {
+          "question": "What deserves a closer look?",
+          "answer": "Distinguish the church, cultural spaces and cemetery. Its position beyond the defences helps explain why fighting reached the convent in 1663."
+        }
+      ]
+    },
+    "cromeleque-dos-almendres": {
+      "observe": [
+        "Start with the gaps and clusters on the slope before inspecting a single stone.",
+        "The isolated Almendres menhir stands at another site roughly 1.3 km northeast of the enclosure."
+      ],
+      "management": "The municipality supplies visitor information and access notices through its tourism services. Observe conservation signage and property boundaries.",
+      "route": [
+        "Reach the Guadalupe area and check the rural approach before heading to the start of the authorised walking route.",
+        "Follow the marked boundary on foot and return the same way, keeping off private agricultural shortcuts."
+      ],
+      "photography": "Use a permitted side view to show the slope and the spacing between stones.",
+      "access": "Herdade dos Almendres, Nossa Senhora da Tourega, Évora, Portugal",
+      "hours": "Check with the institution before travelling.",
+      "price": "Check admission conditions at the entrance.",
+      "faq": [
+        {
+          "question": "Is the separate menhir in the centre of the enclosure?",
+          "answer": "No. The municipal record places the isolated standing stone northeast of the main group."
+        },
+        {
+          "question": "Where should I start the walk?",
+          "answer": "Reach the Guadalupe area and check the rural approach before heading to the start of the authorised walking route."
+        },
+        {
+          "question": "What deserves a closer look?",
+          "answer": "Start with the gaps and clusters on the slope before inspecting a single stone. The isolated Almendres menhir stands at another site roughly 1.3 km northeast of the enclosure."
+        }
+      ]
+    }
+  },
+  "zh": {
+    "teatro-garcia-de-resende": {
+      "observe": [
+        "从池座仰望，一层层包厢围住观众席，看戏的人也进入了别人的视野。",
+        "舞台布景师路易吉·马尼尼曾参与绘制大幕。"
+      ],
+      "management": "剧院由埃武拉戏剧中心 CENDREV 管理。排练、公开参观与演出各有安排，请查剧院节目表。",
+      "route": [
+        "从吉拉尔多广场沿 Rua Nova 上行，走到剧院前的广场。",
+        "沿正立面走到售票处，确认当天的场次或参观活动是否开放观众厅。"
+      ],
+      "photography": "请在允许的区域取景，拍摄室内前先询问。",
+      "access": "Praça Joaquim António de Aguiar, Évora, Portugal",
+      "hours": "请向主办方查询场次与开放时间。",
+      "price": "按选定场次查询票价。",
+      "faq": [
+        {
+          "question": "售票处开门就能进观众厅吗？",
+          "answer": "先问售票员。卖票时观众厅也有可能关闭。"
+        },
+        {
+          "question": "从哪里开始步行？",
+          "answer": "从吉拉尔多广场沿 Rua Nova 上行，走到剧院前的广场。"
+        },
+        {
+          "question": "现场有什么值得细看？",
+          "answer": "从池座仰望，一层层包厢围住观众席，看戏的人也进入了别人的视野。舞台布景师路易吉·马尼尼曾参与绘制大幕。"
+        }
+      ]
+    },
+    "museu-do-relogio": {
+      "observe": [
+        "把怀表和室内摆钟作比较。",
+        "上发条的位置、表盘朝向和机芯外壳，都能提示一件器物原本怎样使用。"
+      ],
+      "management": "钟表博物馆与钟表匠合作修复藏品，负责展览与参观。查询开放时间时请选择埃武拉分馆。",
+      "route": [
+        "从吉拉尔多广场转入 Rua de Serpa Pinto，走到6号。",
+        "在巴罗卡尔宫寻找埃武拉分馆入口，进馆后按陈列柜顺序步行。"
+      ],
+      "photography": "请在允许的区域取景，拍摄室内前先询问。",
+      "access": "Rua de Serpa Pinto 6, 7000-505, Évora, Portugal",
+      "hours": "出发前请查询场馆开放安排。",
+      "price": "请在入口核对参观费用和条件。",
+      "faq": [
+        {
+          "question": "塞尔帕与埃武拉共用一处入口吗？",
+          "answer": "两馆分属不同城市，预约时请看清分馆名称。"
+        },
+        {
+          "question": "从哪里开始步行？",
+          "answer": "从吉拉尔多广场转入 Rua de Serpa Pinto，走到6号。"
+        },
+        {
+          "question": "现场有什么值得细看？",
+          "answer": "把怀表和室内摆钟作比较。上发条的位置、表盘朝向和机芯外壳，都能提示一件器物原本怎样使用。"
+        }
+      ]
+    },
+    "biblioteca-publica-de-evora": {
+      "observe": [
+        "看看书架与阅览桌的安排。",
+        "许多珍本必须先查目录、再申请调阅，不能在开放书架间直接找到。"
+      ],
+      "management": "埃武拉公共图书馆隶属葡萄牙国家图书馆。读者服务台负责登记及特藏的受监督调阅。",
+      "route": [
+        "从罗马神庙穿过 Largo do Conde de Vila Flor 广场，走向图书馆。",
+        "在接待处确认普通阅览室、展览及特藏调阅区各自的开放方式。"
+      ],
+      "photography": "请在允许的区域取景，拍摄室内前先询问。",
+      "access": "Largo do Conde de Vila Flor, Évora, Portugal",
+      "hours": "出发前请查询场馆开放安排。",
+      "price": "请在入口核对参观费用和条件。",
+      "faq": [
+        {
+          "question": "可以自己从架上取下摇篮本翻阅吗？",
+          "answer": "须告知工作人员具体书目，出于保护需要可能要申请许可或使用数字副本。"
+        },
+        {
+          "question": "从哪里开始步行？",
+          "answer": "从罗马神庙穿过 Largo do Conde de Vila Flor 广场，走向图书馆。"
+        },
+        {
+          "question": "现场有什么值得细看？",
+          "answer": "看看书架与阅览桌的安排。许多珍本必须先查目录、再申请调阅，不能在开放书架间直接找到。"
+        }
+      ]
+    },
+    "palacio-barahona": {
+      "observe": [
+        "对照相邻房屋，观察窗户大小与楼层分割。",
+        "从广场另一侧能完整看到立面。"
+      ],
+      "management": "埃武拉上诉法院使用这栋建筑，市政府资料将 Fidelidade 列为业主。司法办事与旅游参观有不同的准入条件。",
+      "route": [
+        "从吉拉尔多广场沿 Rua da República 下行至141–143号。",
+        "走到法院正面相对的位置停留，把入口与台阶留给办事人员。"
+      ],
+      "photography": "请在允许的区域取景，拍摄室内前先询问。",
+      "access": "Rua da República 141–143, Évora, Portugal",
+      "hours": "建筑外观可从公共空间欣赏，进入室内请先核实许可。",
+      "price": "从公共道路欣赏外观免费。",
+      "faq": [
+        {
+          "question": "看宫殿一定要进法院吗？",
+          "answer": "广场上可以看清外立面。若要看室内，需有明确获准的参观安排。"
+        },
+        {
+          "question": "从哪里开始步行？",
+          "answer": "从吉拉尔多广场沿 Rua da República 下行至141–143号。"
+        },
+        {
+          "question": "现场有什么值得细看？",
+          "answer": "对照相邻房屋，观察窗户大小与楼层分割。从广场另一侧能完整看到立面。"
+        }
+      ]
+    },
+    "igreja-e-convento-de-santa-clara": {
+      "observe": [
+        "在花岗岩门廊上寻找方济各会的标志，再抬头看砖砌的镂空塔身。",
+        "轻巧的砖格和厚实的院墙形成鲜明对照。"
+      ],
+      "management": "旧修院由圣克拉拉基础学校使用。校园实行出入管理，教堂的参观安排与上课时间分开。",
+      "route": [
+        "从吉拉尔多广场沿 Rua de Serpa Pinto 向西步行至107号。",
+        "从人行道观察门廊，只沿公共街道绕看外墙。"
+      ],
+      "photography": "请在允许的区域取景，拍摄室内前先询问。",
+      "access": "Rua de Serpa Pinto 107, 7000-537, Évora, Portugal",
+      "hours": "建筑外观可从公共空间欣赏，进入室内请先核实许可。",
+      "price": "从公共道路欣赏外观免费。",
+      "faq": [
+        {
+          "question": "回廊能作为街道间的捷径吗？",
+          "answer": "请沿公共道路步行，从校外即可看教堂外观。"
+        },
+        {
+          "question": "从哪里开始步行？",
+          "answer": "从吉拉尔多广场沿 Rua de Serpa Pinto 向西步行至107号。"
+        },
+        {
+          "question": "现场有什么值得细看？",
+          "answer": "在花岗岩门廊上寻找方济各会的标志，再抬头看砖砌的镂空塔身。轻巧的砖格和厚实的院墙形成鲜明对照。"
+        }
+      ]
+    },
+    "igreja-do-salvador-do-mundo": {
+      "observe": [
+        "把今天笔直的街道与留下的中世纪塔楼、小回廊联系起来。",
+        "若教堂开放，祭坛正面的彩砖纹样让人联想到印葡织物。"
+      ],
+      "management": "埃武拉市政府保存建筑资料，并将遗产咨询转介阿连特茹文化部门。要看祭坛彩砖，请先在教堂入口核实开放情况。",
+      "route": [
+        "从塞尔托里奥广场的市政厅出发，找到救世主教堂。",
+        "继续走到 Rua da Olivença 找邮局，借新旧建筑的位置判断修院原来的范围。"
+      ],
+      "photography": "请在允许的区域取景，拍摄室内前先询问。",
+      "access": "Rua do Salvador 2, 7000-509, Évora, Portugal",
+      "hours": "建筑外观可从公共空间欣赏，进入室内请先核实许可。",
+      "price": "从公共道路欣赏外观免费。",
+      "faq": [
+        {
+          "question": "为什么要绕到邮局？",
+          "answer": "街道与邮局占用的是二十世纪拆院后腾出的部分土地。"
+        },
+        {
+          "question": "从哪里开始步行？",
+          "answer": "从塞尔托里奥广场的市政厅出发，找到救世主教堂。"
+        },
+        {
+          "question": "现场有什么值得细看？",
+          "answer": "把今天笔直的街道与留下的中世纪塔楼、小回廊联系起来。若教堂开放，祭坛正面的彩砖纹样让人联想到印葡织物。"
+        }
+      ]
+    },
+    "igreja-de-sao-tiago": {
+      "observe": [
+        "在两塔之间的门顶寻找骑马的圣雅各像。",
+        "侧墙有一处标记1722年的苦路站，把目光从正立面引向当年的游行路线。"
+      ],
+      "management": "市政府遗产名录记载了这里原有的堂区和皇家教堂职能。礼拜安排和室内摄影许可请在教堂入口查询。",
+      "route": [
+        "从 Largo do Conde de Vila Flor 走到 Largo de S. Tiago。",
+        "后退几步看山花，再沿人行道顺侧墙寻找苦路站。"
+      ],
+      "photography": "请在允许的区域取景，拍摄室内前先询问。",
+      "access": "Largo de S. Tiago, 7000-509, Évora, Portugal",
+      "hours": "建筑外观可从公共空间欣赏，进入室内请先核实许可。",
+      "price": "从公共道路欣赏外观免费。",
+      "faq": [
+        {
+          "question": "苦路站在哪一面？",
+          "answer": "请看侧墙。骑马的雅各像则在正立面门顶。"
+        },
+        {
+          "question": "从哪里开始步行？",
+          "answer": "从 Largo do Conde de Vila Flor 走到 Largo de S. Tiago。"
+        },
+        {
+          "question": "现场有什么值得细看？",
+          "answer": "在两塔之间的门顶寻找骑马的圣雅各像。侧墙有一处标记1722年的苦路站，把目光从正立面引向当年的游行路线。"
+        }
+      ]
+    },
+    "igreja-de-sao-mamede": {
+      "observe": [
+        "在中殿区分地毯般连续铺陈的彩砖与其他绘画纹样，再抬头观察1691年绘成的肋拱顶。"
+      ],
+      "management": "圣马梅德堂区在此举行礼拜，堂内参观以开门情况和礼拜安排为准。",
+      "route": [
+        "从旧摩尔街区沿指向 Rua das Alcaçarias 1 的路标步行。",
+        "先从广场看教堂的位置；若已开门，再沿中殿缓步前行观察拱顶。"
+      ],
+      "photography": "请在允许的区域取景，拍摄室内前先询问。",
+      "access": "Rua das Alcaçarias 1, 7000-138, Évora, Portugal",
+      "hours": "建筑外观可从公共空间欣赏，进入室内请先核实许可。",
+      "price": "从公共道路欣赏外观免费。",
+      "faq": [
+        {
+          "question": "彩砖和拱顶彩绘也是中世纪遗物吗？",
+          "answer": "教堂起源于中世纪，所述的装饰则属于十七世纪。"
+        },
+        {
+          "question": "从哪里开始步行？",
+          "answer": "从旧摩尔街区沿指向 Rua das Alcaçarias 1 的路标步行。"
+        },
+        {
+          "question": "现场有什么值得细看？",
+          "answer": "在中殿区分地毯般连续铺陈的彩砖与其他绘画纹样，再抬头观察1691年绘成的肋拱顶。"
+        }
+      ]
+    },
+    "convento-dos-remedios": {
+      "observe": [
+        "分辨旧教堂、文化活动场地和墓园各自的边界。",
+        "站在城墙外回望，更容易理解为什么1663年的战斗会波及这里。"
+      ],
+      "management": "埃武拉市政府修复建筑，设考古服务和展览空间。Eborae Mvsica 协会在旧教堂开展音乐活动。",
+      "route": [
+        "由阿尔孔谢尔门出城，走人行横道前往 Avenida de São Sebastião。",
+        "沿路标到修院入口，看公告选择展览或音乐会的入场处。"
+      ],
+      "photography": "请在允许的区域取景，拍摄室内前先询问。",
+      "access": "Avenida de São Sebastião, Évora, Portugal",
+      "hours": "出发前请查询场馆开放安排。",
+      "price": "请在入口核对参观费用和条件。",
+      "faq": [
+        {
+          "question": "看音乐会要经过墓园吗？",
+          "answer": "请走主办方标明的入口。墓园是单独的空间，应保持安静。"
+        },
+        {
+          "question": "从哪里开始步行？",
+          "answer": "由阿尔孔谢尔门出城，走人行横道前往 Avenida de São Sebastião。"
+        },
+        {
+          "question": "现场有什么值得细看？",
+          "answer": "分辨旧教堂、文化活动场地和墓园各自的边界。站在城墙外回望，更容易理解为什么1663年的战斗会波及这里。"
+        }
+      ]
+    },
+    "cromeleque-dos-almendres": {
+      "observe": [
+        "先看坡地上石柱之间的间距和分组，再近看一块石头。",
+        "单独的阿尔门德雷斯立石在石阵东北约1.3公里处，是另一处地点。"
+      ],
+      "management": "市政府旅游服务部门提供遗址资料和通行公告。现场参观按保护标识与土地边界行走。",
+      "route": [
+        "先到 Guadalupe 一带了解乡间道路的通行情况，再前往获准步道的起点。",
+        "沿标出的遗址边界步行，原路返回，避免穿过私人农地抄近路。"
+      ],
+      "photography": "从允许停留的侧面角度拍下坡度与石柱之间的间距。",
+      "access": "Herdade dos Almendres, Nossa Senhora da Tourega, Évora, Portugal",
+      "hours": "出发前请查询场馆开放安排。",
+      "price": "请在入口核对参观费用和条件。",
+      "faq": [
+        {
+          "question": "单独的立石就在石阵中央吗？",
+          "answer": "市政府记录将东北方向的独立立石与石阵明确分开。"
+        },
+        {
+          "question": "从哪里开始步行？",
+          "answer": "先到 Guadalupe 一带了解乡间道路的通行情况，再前往获准步道的起点。"
+        },
+        {
+          "question": "现场有什么值得细看？",
+          "answer": "先看坡地上石柱之间的间距和分组，再近看一块石头。单独的阿尔门德雷斯立石在石阵东北约1.3公里处，是另一处地点。"
+        }
+      ]
+    }
+  },
+  "mwl": {
+    "teatro-garcia-de-resende": {
+      "observe": [
+        "De la plateia, ls camarotes puonen l público drento de l espetáculo.",
+        "L cenógrafo Luigi Manini ajudou a pintar l pano de l palco."
+      ],
+      "management": "L Centro Dramático de Évora (CENDREV) gere l teatro. Cunsulte l programa para distinguir las besitas de ls ensaios i de las representaçones.",
+      "route": [
+        "Saia de la Praça do Giraldo i suba pula Rua Nova até la praça de l teatro.",
+        "Siga la fachada até la bilheteira i pregunte se la besita dá acésso a la sala."
+      ],
+      "photography": "Faga fotografies ne ls spácios permitidos i pregunte antes de fotografar drento.",
+      "access": "Praça Joaquim António de Aguiar, Évora, Portugal",
+      "hours": "Cumpare l horário de la sesón cul organizador.",
+      "price": "Pergunte al organizador l preço de la sesón scolhida.",
+      "faq": [
+        {
+          "question": "Bilheteira abierta quier dezir sala abierta?",
+          "answer": "Pregunte na bilheteira. Puoden bender bilhetes cun l auditório cerrado."
+        },
+        {
+          "question": "Adonde ampeço la caminhada?",
+          "answer": "Saia de la Praça do Giraldo i suba pula Rua Nova até la praça de l teatro."
+        },
+        {
+          "question": "Qué bale la pena mirar cun vagar?",
+          "answer": "De la plateia, ls camarotes puonen l público drento de l espetáculo. L cenógrafo Luigi Manini ajudou a pintar l pano de l palco."
+        }
+      ]
+    },
+    "museu-do-relogio": {
+      "observe": [
+        "Compare un relógio de bolso cun outro d'ua sala.",
+        "Mire adonde se dá cuorda, la posiçon de l mostrador i la caixa que guarda l mecanismo."
+      ],
+      "management": "L Museu do Relógio cuida de la coleçon i de l restauro cul auxílio de relojeiros. Cumpare l horário de l polo de Ébora cun l de Serpa.",
+      "route": [
+        "De la Praça do Giraldo antre na Rua de Serpa Pinto i pare ne l número 6.",
+        "Procure la antrada ne l Palácio do Barrocal i siga las bitrinas de l polo de Ébora."
+      ],
+      "photography": "Faga fotografies ne ls spácios permitidos i pregunte antes de fotografar drento.",
+      "access": "Rua de Serpa Pinto 6, 7000-505, Évora, Portugal",
+      "hours": "Cunsulte la anstituiçon antes de salir.",
+      "price": "Cumpare las cundiçones de la besita a la antrada.",
+      "faq": [
+        {
+          "question": "Serpa i Ébora ténen la mesma antrada?",
+          "answer": "Son dous lhugares apartados. Mire l polo screbido na reserba antes de biajar."
+        },
+        {
+          "question": "Adonde ampeço la caminhada?",
+          "answer": "De la Praça do Giraldo antre na Rua de Serpa Pinto i pare ne l número 6."
+        },
+        {
+          "question": "Qué bale la pena mirar cun vagar?",
+          "answer": "Compare un relógio de bolso cun outro d'ua sala. Mire adonde se dá cuorda, la posiçon de l mostrador i la caixa que guarda l mecanismo."
+        }
+      ]
+    },
+    "biblioteca-publica-de-evora": {
+      "observe": [
+        "Mire las mesas de lheitura i las stantes.",
+        "Muitos documentos pídense pul catálogo i nun stan amostra ne l corredor."
+      ],
+      "management": "La Biblioteca Pública de Ébora fai parte de la Biblioteca Nacional de Portugal. L serbício de lheitura orienta l registro i la cunsulta de ls fondos antigos.",
+      "route": [
+        "De l Templo Romano atravesse l Largo do Conde de Vila Flor até la biblioteca.",
+        "Na receçon pergunte polas salas de lheitura, las sposiçones i la cunsulta de reservados."
+      ],
+      "photography": "Faga fotografies ne ls spácios permitidos i pregunte antes de fotografar drento.",
+      "access": "Largo do Conde de Vila Flor, Évora, Portugal",
+      "hours": "Cunsulte la anstituiçon antes de salir.",
+      "price": "Cumpare las cundiçones de la besita a la antrada.",
+      "faq": [
+        {
+          "question": "Puodo folhear un lhibro antigo de la stante?",
+          "answer": "Pregunte polas cundiçones de l eisemplar. La cunserbaçon puode pedir ua autorizaçon ó ua cópia digital."
+        },
+        {
+          "question": "Adonde ampeço la caminhada?",
+          "answer": "De l Templo Romano atravesse l Largo do Conde de Vila Flor até la biblioteca."
+        },
+        {
+          "question": "Qué bale la pena mirar cun vagar?",
+          "answer": "Mire las mesas de lheitura i las stantes. Muitos documentos pídense pul catálogo i nun stan amostra ne l corredor."
+        }
+      ]
+    },
+    "palacio-barahona": {
+      "observe": [
+        "Cumpare las bentanas i ls pisos culs de las casas bezinas.",
+        "De l outro lhado de l largo puode ber la fachada antreira."
+      ],
+      "management": "L Tribunal da Relação de Évora oucupa l palácio. L munecípio indica la Fidelidade cumo propietária. La antrada pa assuntos de justiça ten regras próprias.",
+      "route": [
+        "De la Praça do Giraldo baixe pula Rua da República até ls números 141–143.",
+        "Pare na frente de l tribunal sin tapar scadas nin puortas."
+      ],
+      "photography": "Faga fotografies ne ls spácios permitidos i pregunte antes de fotografar drento.",
+      "access": "Rua da República 141–143, Évora, Portugal",
+      "hours": "Mire l sterior de l spácio público i cumpare la permisón antes de antrar.",
+      "price": "Ber de la rue pública ye grátis.",
+      "faq": [
+        {
+          "question": "Ye preciso antrar ne l tribunal pa ber l palácio?",
+          "answer": "La fachada bé-se de l largo. Cunte cul antrior solo nuna besita autorizada."
+        },
+        {
+          "question": "Adonde ampeço la caminhada?",
+          "answer": "De la Praça do Giraldo baixe pula Rua da República até ls números 141–143."
+        },
+        {
+          "question": "Qué bale la pena mirar cun vagar?",
+          "answer": "Cumpare las bentanas i ls pisos culs de las casas bezinas. De l outro lhado de l largo puode ber la fachada antreira."
+        }
+      ]
+    },
+    "igreja-e-convento-de-santa-clara": {
+      "observe": [
+        "Procure ls sinais franciscanos nos portales de granito i las torres de ladriello furado.",
+        "La rede abierta fai cuntraste cul muro de la clausura."
+      ],
+      "management": "La Escola Básica de Santa Clara oucupa l antigo cumbento i controla l recinto scolar. L acésso a la eigreija ye apartado de las aulas.",
+      "route": [
+        "De la Praça do Giraldo ande pula Rua de Serpa Pinto até l número 107.",
+        "Mire ls portales de l passeio i ande solo pul perímetro público."
+      ],
+      "photography": "Faga fotografies ne ls spácios permitidos i pregunte antes de fotografar drento.",
+      "access": "Rua de Serpa Pinto 107, 7000-537, Évora, Portugal",
+      "hours": "Mire l sterior de l spácio público i cumpare la permisón antes de antrar.",
+      "price": "Ber de la rue pública ye grátis.",
+      "faq": [
+        {
+          "question": "L claustro ye un atalho público?",
+          "answer": "Fique nas rues públicas. Puode ber la eigreija sin atravessar la scuola."
+        },
+        {
+          "question": "Adonde ampeço la caminhada?",
+          "answer": "De la Praça do Giraldo ande pula Rua de Serpa Pinto até l número 107."
+        },
+        {
+          "question": "Qué bale la pena mirar cun vagar?",
+          "answer": "Procure ls sinais franciscanos nos portales de granito i las torres de ladriello furado. La rede abierta fai cuntraste cul muro de la clausura."
+        }
+      ]
+    },
+    "igreja-do-salvador-do-mundo": {
+      "observe": [
+        "Cumpare la rue moderna cula torre medieval i l pequeinho claustro.",
+        "Drento, se la puorta stá abierta, ls azulejos de ls altares lhembran panos indo-portugueses."
+      ],
+      "management": "La Câmara documenta l cunjunto i remete las preguntas patrimoniales als serbícios culturales de l Alentejo. Pregunte a la puorta antes de cuntar cula besita antrior.",
+      "route": [
+        "Saia de ls Paços do Concelho na Praça do Sertório i procure la eigreija de l Salbador.",
+        "Ande até la Rua da Olivença i procure ls correios para ber l spácio que l cumbento perdéu."
+      ],
+      "photography": "Faga fotografies ne ls spácios permitidos i pregunte antes de fotografar drento.",
+      "access": "Rua do Salvador 2, 7000-509, Évora, Portugal",
+      "hours": "Mire l sterior de l spácio público i cumpare la permisón antes de antrar.",
+      "price": "Ber de la rue pública ye grátis.",
+      "faq": [
+        {
+          "question": "Para que passar polos correios?",
+          "answer": "La rue nuoba i ls correios oucupórun parte de l antiguo cumbento apuis de las demoliçones de l seclo XX."
+        },
+        {
+          "question": "Adonde ampeço la caminhada?",
+          "answer": "Saia de ls Paços do Concelho na Praça do Sertório i procure la eigreija de l Salbador."
+        },
+        {
+          "question": "Qué bale la pena mirar cun vagar?",
+          "answer": "Cumpare la rue moderna cula torre medieval i l pequeinho claustro. Drento, se la puorta stá abierta, ls azulejos de ls altares lhembran panos indo-portugueses."
+        }
+      ]
+    },
+    "igreja-de-sao-tiago": {
+      "observe": [
+        "Procure Santiago a cabalho antre las torres, por riba de la puorta.",
+        "Na parede de l lhado, ua staçon de la Via Sacra de 1722 lembra l camino de la perciçon."
+      ],
+      "management": "L imbentairo municipal registra l antigo papel de paróquia i colegiada. La eigreija organiza l culto i la permisón pa fotografar drento.",
+      "route": [
+        "De l Largo do Conde de Vila Flor siga até l Largo de S. Tiago.",
+        "Recue pa ber l fronton i siga la parede lateral pul passeio até la staçon de la Via Sacra."
+      ],
+      "photography": "Faga fotografies ne ls spácios permitidos i pregunte antes de fotografar drento.",
+      "access": "Largo de S. Tiago, 7000-509, Évora, Portugal",
+      "hours": "Mire l sterior de l spácio público i cumpare la permisón antes de antrar.",
+      "price": "Ber de la rue pública ye grátis.",
+      "faq": [
+        {
+          "question": "Adonde queda la staçon de la Via Sacra?",
+          "answer": "Na parede de l lhado. La figura a cabalho stá an riba de l portal principal."
+        },
+        {
+          "question": "Adonde ampeço la caminhada?",
+          "answer": "De l Largo do Conde de Vila Flor siga até l Largo de S. Tiago."
+        },
+        {
+          "question": "Qué bale la pena mirar cun vagar?",
+          "answer": "Procure Santiago a cabalho antre las torres, por riba de la puorta. Na parede de l lhado, ua staçon de la Via Sacra de 1722 lembra l camino de la perciçon."
+        }
+      ]
+    },
+    "igreja-de-sao-mamede": {
+      "observe": [
+        "Na nave destinga ls padrões repetidos de ls azulejos de tapete de las outras figuras.",
+        "Lhebante ls uolhos pa la abóbada cun nerbios, pintada an 1691."
+      ],
+      "management": "La paróquia de São Mamede usa la eigreija pa l culto. L acésso drento depende de la abertura i de las celebraçones.",
+      "route": [
+        "Saia de la Mouraria i siga las placas pa l Rua das Alcaçarias 1.",
+        "Mire l templo de l largo i, se la puorta stá abierta, ande pula nave pa ber la abóbada."
+      ],
+      "photography": "Faga fotografies ne ls spácios permitidos i pregunte antes de fotografar drento.",
+      "access": "Rua das Alcaçarias 1, 7000-138, Évora, Portugal",
+      "hours": "Mire l sterior de l spácio público i cumpare la permisón antes de antrar.",
+      "price": "Ber de la rue pública ye grátis.",
+      "faq": [
+        {
+          "question": "Ls azulejos i la abóbada son medievales?",
+          "answer": "La fundaçon ye medieval, mas la decoraçon descrita ye de l seclo XVII."
+        },
+        {
+          "question": "Adonde ampeço la caminhada?",
+          "answer": "Saia de la Mouraria i siga las placas pa l Rua das Alcaçarias 1."
+        },
+        {
+          "question": "Qué bale la pena mirar cun vagar?",
+          "answer": "Na nave destinga ls padrões repetidos de ls azulejos de tapete de las outras figuras. Lhebante ls uolhos pa la abóbada cun nerbios, pintada an 1691."
+        }
+      ]
+    },
+    "convento-dos-remedios": {
+      "observe": [
+        "Destinga la eigreija, ls spácios culturales i l cemitério.",
+        "La posiçon fuora de la defesa ajuda a antender ls combates de 1663."
+      ],
+      "management": "La Câmara Municipal recuperou l cunjunto para l arqueologie i las sposiçones. L grupo Eborae Mvsica trabalha na antiga eigreija.",
+      "route": [
+        "Saia pula Porta de Alconchel i atravesse na passadeira para la Avenida de São Sebastião.",
+        "Siga pa la antrada assinalada de l cumbento i mire l programa de sposiçones i cunciertos."
+      ],
+      "photography": "Faga fotografies ne ls spácios permitidos i pregunte antes de fotografar drento.",
+      "access": "Avenida de São Sebastião, Évora, Portugal",
+      "hours": "Cunsulte la anstituiçon antes de salir.",
+      "price": "Cumpare las cundiçones de la besita a la antrada.",
+      "faq": [
+        {
+          "question": "L cuncierto i l cemitério ténen l mesmo camino?",
+          "answer": "Siga la antrada que indica l organizador. L cemitério ye un spácio apartado i silencioso."
+        },
+        {
+          "question": "Adonde ampeço la caminhada?",
+          "answer": "Saia pula Porta de Alconchel i atravesse na passadeira para la Avenida de São Sebastião."
+        },
+        {
+          "question": "Qué bale la pena mirar cun vagar?",
+          "answer": "Destinga la eigreija, ls spácios culturales i l cemitério. La posiçon fuora de la defesa ajuda a antender ls combates de 1663."
+        }
+      ]
+    },
+    "cromeleque-dos-almendres": {
+      "observe": [
+        "Mire purmeiro ls grupos i ls spácios antre las piedras.",
+        "L menir solico de ls Almendres queda noutro lhugar, a cerca de 1,3 km pa nordeste."
+      ],
+      "management": "L munecípio dá anformaçon i abisos de acésso polos serbícios de turismo. Respeite las placas de cunserbaçon i ls limites de las tierras.",
+      "route": [
+        "Chegue a la zona de Guadalupe i cumpare l acésso rural antes de seguir pa l ampeço de l camino autorizado.",
+        "Ande a pie pul limite marcado i buolte pul mesmo camino, sin cortar por tierras particulares."
+      ],
+      "photography": "Scuolha ua bista de l lhado permitido pa mostrar la ancosta i ls spácios antre las piedras.",
+      "access": "Herdade dos Almendres, Nossa Senhora da Tourega, Évora, Portugal",
+      "hours": "Cunsulte la anstituiçon antes de salir.",
+      "price": "Cumpare las cundiçones de la besita a la antrada.",
+      "faq": [
+        {
+          "question": "L menir solico queda ne l meio de l recinto?",
+          "answer": "Nó. La ficha municipal puone l menir apartado pa nordeste de l grupo de piedras."
+        },
+        {
+          "question": "Adonde ampeço la caminhada?",
+          "answer": "Chegue a la zona de Guadalupe i cumpare l acésso rural antes de seguir pa l ampeço de l camino autorizado."
+        },
+        {
+          "question": "Qué bale la pena mirar cun vagar?",
+          "answer": "Mire purmeiro ls grupos i ls spácios antre las piedras. L menir solico de ls Almendres queda noutro lhugar, a cerca de 1,3 km pa nordeste."
+        }
+      ]
+    }
+  }
+};
+
 export const heritageDeepTranslations: Record<Language, Record<string, DeepFields>> = Object.fromEntries(
-  (['en', 'zh', 'mwl'] as const).map(locale => [locale, Object.fromEntries(
+  (['en', 'zh', 'mwl'] as const).map(locale => [locale, {...additionalDetails[locale], ...Object.fromEntries(
     Object.entries(details[locale]).map(([slug, entry]) => {
       const basic = heritageTranslations[locale][slug];
       const faq = locale === 'zh'
@@ -88,7 +966,9 @@ export const heritageDeepTranslations: Record<Language, Record<string, DeepField
         : locale === 'en'
           ? [{ question: `Can I include ${basic.name} on a walking itinerary?`, answer: `${basic.visit} ${entry.access}` }, { question: 'What should I verify before visiting?', answer: `${entry.hours} ${entry.price}` }]
           : [{ question: `Puodo besitar ${basic.name} nun percurso a pie?`, answer: `${basic.visit} ${entry.access}` }, { question: 'Qué debo cumprobar antes de la besita?', answer: `${entry.hours} ${entry.price}` }];
+      const subject = locale === 'zh' ? '现场值得留意哪些细节？' : locale === 'en' ? 'Which details should I look for on site?' : 'Qué detalhes debo mirar ne l lhugar?';
+      faq.push({ question: subject, answer: entry.observe.join(locale === 'zh' ? '；' : ' · ') });
       return [slug, { ...entry, faq }];
     }),
-  )]),
+  )}]),
 ) as unknown as Record<Language, Record<string, DeepFields>>;

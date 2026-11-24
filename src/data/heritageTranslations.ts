@@ -2,6 +2,86 @@ export type HeritageTranslation = { name: string; subtitle: string; intro: strin
 
 export const heritageTranslations: Record<'en' | 'zh' | 'mwl', Record<string, HeritageTranslation>> = {
   en: {
+  "teatro-garcia-de-resende": {
+    "name": "Garcia de Resende Theatre",
+    "subtitle": "A house built to see and be seen",
+    "intro": "Ramalho Perdigão's initiative laid the foundation stone in 1881.",
+    "history": "The Barahona family carried the work forward after his death. The Lisbon company from Teatro D. Maria II opened the stage in 1892, giving Évora a venue for touring productions.",
+    "features": "From the stalls, the tiers of boxes frame the audience as part of the spectacle. Scenic artist Luigi Manini contributed to the painted stage curtain.",
+    "visit": "Allow for the scheduled session if going inside. The square also makes a short stop between Giraldo and the upper town."
+  },
+  "museu-do-relogio": {
+    "name": "Clock Museum, Évora branch",
+    "subtitle": "A collection that started with three stopped watches",
+    "intro": "António Tavares d’Almeida inherited three broken pocket watches in 1972.",
+    "history": "Repair became the thread running through the collection, which opened to visitors in 1995. The Évora branch opened in 2011, separate from the museum in Serpa.",
+    "features": "Compare a pocket watch with a clock designed for a room. Look for the winding point, the position of the dial and the case that protects the movement.",
+    "visit": "Fit the museum between the centre and Porta de Alconchel. Allow time for the smaller movements that reward close inspection."
+  },
+  "biblioteca-publica-de-evora": {
+    "name": "Évora Public Library",
+    "subtitle": "An archbishop’s collection beside the Roman temple",
+    "intro": "Frei Manuel do Cenáculo founded the library in 1805.",
+    "history": "Legal deposit has enriched its holdings since 1931. Maps and printed music share its catalogues with books from the early years of European printing.",
+    "features": "Notice how desks and shelving relate in a working reading room. Many holdings must be requested through the catalogue and will never be on an open display shelf.",
+    "visit": "Visit the square first and treat research in the collections as a separate activity requiring preparation."
+  },
+  "palacio-barahona": {
+    "name": "Barahona Palace",
+    "subtitle": "A nineteenth-century home adapted for the courts",
+    "intro": "The house dates from the 1860s.",
+    "history": "Its conversion into the Court of Appeal changed its relationship with the town: the street still offers a view of the residence, while the restored rooms belong to a working court.",
+    "features": "Compare the window scale and arrangement of floors with the neighbouring houses. Step back across the square to see the full elevation.",
+    "visit": "Combine the façade with the public garden and return to Praça do Giraldo along Rua da República."
+  },
+  "igreja-e-convento-de-santa-clara": {
+    "name": "Santa Clara Church and Convent",
+    "subtitle": "From enclosure to classroom",
+    "intro": "Bishop Vasco Perdigão founded this convent at the former Paço dos Falcões in the fifteenth century.",
+    "history": "The community remained until 1903. Military use followed, then education from 1951.",
+    "features": "Find the Franciscan emblems on the granite doorways and the open brick latticework of the towers. Their airy pattern contrasts with the solid walls of the enclosure.",
+    "visit": "Plan an exterior stop away from pupil arrival and dismissal times."
+  },
+  "igreja-do-salvador-do-mundo": {
+    "name": "Church of Salvador do Mundo",
+    "subtitle": "Reading a convent from its fragments",
+    "intro": "The church opened in 1610 on part of the former palace of the Counts of Sortelha.",
+    "history": "Demolition in 1942 removed much of the convent, making room for Rua da Olivença and the post office.",
+    "features": "Compare the modern street line with the surviving medieval tower and small cloister. Inside the church, when accessible, tiled altar fronts evoke Indo-Portuguese textiles.",
+    "visit": "Read the urban changes outside first, then add the tiled altar fronts if the church opens."
+  },
+  "igreja-de-sao-tiago": {
+    "name": "Church of São Tiago",
+    "subtitle": "A mounted saint above the portal",
+    "intro": "This former royal collegiate church existed by 1302.",
+    "history": "Sixteenth- and seventeenth-century rebuilding altered its outline but left the early chancel and the bevelled Manueline battlements.",
+    "features": "Find the mounted saint above the doorway between the towers. A station of the cross dated 1722 draws the eye around the side to the route of a procession.",
+    "visit": "Begin outside before checking the nave. This separates images of the saint from those connected to the procession."
+  },
+  "igreja-de-sao-mamede": {
+    "name": "São Mamede Church",
+    "subtitle": "A painted vault beside the old Mouraria",
+    "intro": "This medieval church beside the former Moorish quarter was extensively rebuilt in the sixteenth century.",
+    "history": "Humanist André de Resende served as its chaplain. The interior decoration introduces a later chapter in the seventeenth century.",
+    "features": "In the nave, distinguish repeating carpet-like tile patterns from the other painted motifs. Look up to the ribbed vault, painted in 1691.",
+    "visit": "Light inside can be low. Give your eyes time to adjust before comparing patterns along the nave."
+  },
+  "convento-dos-remedios": {
+    "name": "Remédios Convent",
+    "subtitle": "Music and archaeology beyond the walls",
+    "intro": "Discalced Carmelites established themselves outside Évora’s medieval walls in the sixteenth century.",
+    "history": "Their church was consecrated in 1614. After the religious orders were dissolved, the municipality received the convent and enclosure, which became a public cemetery.",
+    "features": "Distinguish the church, cultural spaces and cemetery. Its position beyond the defences helps explain why fighting reached the convent in 1663.",
+    "visit": "Choose the exhibition or performance first. Cemetery hours do not tell you when cultural spaces open."
+  },
+  "cromeleque-dos-almendres": {
+    "name": "Almendres stone enclosure",
+    "subtitle": "Reading the arrangement of stones on a slope",
+    "intro": "Henrique Leonor Pina identified the site in 1964 during geological survey work.",
+    "history": "Many monoliths were lying down when investigated; the positions of several upright stones today reflect documented excavation and re-erection.",
+    "features": "Start with the gaps and clusters on the slope before inspecting a single stone. The isolated Almendres menhir stands at another site roughly 1.3 km northeast of the enclosure.",
+    "visit": "Allow separately for the rural approach and the walk. Check access conditions before leaving town."
+  },
     'termas-romanas-de-evora':{name:'Roman Baths of Évora',subtitle:'Ancient public baths beneath the Town Hall',intro:'Inside Évora Town Hall on Largo do Sertório, these archaeological remains reveal a part of the Roman city hidden beneath later civic buildings. They explain the role of bathing and heating in Roman urban life.',history:'The remains were discovered in 1987 during work in the old part of the municipal building. The excavated complex covers approximately 300 square metres and preserves evidence of public baths in Roman Évora.',features:'Identify the laconicum (heated or steam room), praefurnium (heating area) and natatio (pool). These are protected archaeological ruins, not working bathing facilities.',visit:'Allow 20–40 minutes when public access is available. Pair the site with Giraldo Square and the Roman Temple.'},
     'igreja-de-sao-vicente':{name:'Church of Saint Vincent, Évora',subtitle:'A neighbourhood church linked to the tradition of Évora’s martyrs',intro:'Saint Vincent Church is a quieter stop on the old-town streets. Its dedication recalls a local religious tradition while its setting shows how small churches fit into the historic urban fabric.',history:'The church is associated with the tradition of Saints Vincent, Sabina and Cristeta, remembered as the Martyrs of Évora. Humanist André de Resende helped spread this tradition, which should be distinguished from the documented building history.',features:'Study the façade and how the church meets the narrow streets. Interior details can be examined only when the building is open for authorised visits.',visit:'Allow 15–30 minutes outside, longer if entry is available. Continue towards the Church of Mercy or Giraldo Square.'},
     'jardim-publico-de-evora':{name:'Évora Public Garden',subtitle:'Romantic landscaped walks and historic follies',intro:'The Public Garden offers shade and a slower pace beside the southern old town. Its paths connect the Palace of Dom Manuel with São Francisco Church.',history:'The Public Promenade began in 1863 under Giuseppe Cinatti, following nineteenth-century Romantic garden ideals. The Peace Olive Tree was planted by the municipality in 1919.',features:'Notice the shaded avenues, deliberately picturesque ruins, mature trees and sightlines towards the surviving royal palace.',visit:'Allow 30–60 minutes for a relaxed walk, combined with the Palace of Dom Manuel and nearby church.'},
@@ -25,6 +105,86 @@ export const heritageTranslations: Record<'en' | 'zh' | 'mwl', Record<string, He
     'igreja-de-santo-antao': {name:'Church of Santo Antão',subtitle:'The church facing Praça do Giraldo',intro:'Standing at one end of the city’s main square, Santo Antão gives the public space a memorable architectural endpoint.',history:'The church is part of the square’s evolving religious and civic history, reflecting the close connection between worship and everyday urban life.',features:'View the façade from the fountain and compare its proportions with the surrounding arcaded buildings.',visit:'Allow 15–30 minutes for the exterior and, if open, the interior. Entry may depend on worship schedules.'},
   },
   zh: {
+  "teatro-garcia-de-resende": {
+    "name": "加西亚·德雷森德剧院",
+    "subtitle": "从观众席看十九世纪的社交生活",
+    "intro": "拉马略·佩尔迪冈发起建造剧院，1881年奠基。",
+    "history": "他去世后，巴拉奥纳家族接手续建。 1892年里斯本玛丽亚二世剧院的剧团前来揭幕，此后埃武拉也有了接待巡演的大舞台。",
+    "features": "从池座仰望，一层层包厢围住观众席，看戏的人也进入了别人的视野。舞台布景师路易吉·马尼尼曾参与绘制大幕。",
+    "visit": "参观内厅请按活动时长留足时间，只看外观可安排在吉拉尔多广场和上城街区之间。"
+  },
+  "museu-do-relogio": {
+    "name": "埃武拉钟表博物馆",
+    "subtitle": "从三块停走的怀表说起",
+    "intro": "1972年安东尼奥·塔瓦雷斯·德阿尔梅达继承了三块损坏的怀表。",
+    "history": "修复机械成了他收藏的主线，1995年收藏首次对公众开放。 埃武拉分馆于2011年开馆，与塞尔帕馆分处两城。",
+    "features": "把怀表和室内摆钟作比较。上发条的位置、表盘朝向和机芯外壳，都能提示一件器物原本怎样使用。",
+    "visit": "可安排在市中心与阿尔孔谢尔门之间，小型机芯值得留出细看的时间。"
+  },
+  "biblioteca-publica-de-evora": {
+    "name": "埃武拉公共图书馆",
+    "subtitle": "罗马神庙旁的大主教藏书",
+    "intro": "曼努埃尔·杜塞纳库洛于1805年创建图书馆。",
+    "history": "自1931年起，这里接收依法呈缴的出版物。 目录里既有地图和印刷乐谱，也有欧洲印刷术早期的珍本。",
+    "features": "看看书架与阅览桌的安排。许多珍本必须先查目录、再申请调阅，不能在开放书架间直接找到。",
+    "visit": "可先游览广场，若要查阅馆藏，请将检索书目与登记所需时间单独计入行程。"
+  },
+  "palacio-barahona": {
+    "name": "巴拉奥纳宫",
+    "subtitle": "从十九世纪宅邸到上诉法院",
+    "intro": "宅邸建于十九世纪六十年代。",
+    "history": "它成为上诉法院后，与城市的关系也变了。 街上仍可欣赏昔日大宅的外观，修复过的厅室则是实际办公空间。",
+    "features": "对照相邻房屋，观察窗户大小与楼层分割。从广场另一侧能完整看到立面。",
+    "visit": "看过宅邸后可顺游公共花园，再沿 Rua da República 返回吉拉尔多广场。"
+  },
+  "igreja-e-convento-de-santa-clara": {
+    "name": "圣克拉拉教堂与修道院",
+    "subtitle": "从隐修院到学校",
+    "intro": "十五世纪，主教瓦斯科·佩尔迪冈在旧宫址上创办修道院。",
+    "history": "修女群体在此生活到1903年，后来院舍曾用于军事用途，1951年起转作学校。",
+    "features": "在花岗岩门廊上寻找方济各会的标志，再抬头看砖砌的镂空塔身。轻巧的砖格和厚实的院墙形成鲜明对照。",
+    "visit": "避开学生集中上下学的时段，更方便停下观察。"
+  },
+  "igreja-do-salvador-do-mundo": {
+    "name": "救世主教堂",
+    "subtitle": "从残存建筑辨认消失的修院",
+    "intro": "教堂于1610年在索尔特利亚伯爵旧宫的一部分上启用。",
+    "history": "1942年修院大部分拆除，用地辟为 Rua da Olivença 和邮局。",
+    "features": "把今天笔直的街道与留下的中世纪塔楼、小回廊联系起来。若教堂开放，祭坛正面的彩砖纹样让人联想到印葡织物。",
+    "visit": "先从街上辨认城市格局的改变，若教堂开放，再进去看祭坛的彩砖。"
+  },
+  "igreja-de-sao-tiago": {
+    "name": "圣雅各教堂",
+    "subtitle": "在双塔之间寻找骑马圣像",
+    "intro": "皇家协同教堂至迟在1302年便已存在。",
+    "history": "十六、十七世纪的改建重塑了建筑，但早期圣坛和曼努埃尔风格的切角垛口仍留下痕迹。",
+    "features": "在两塔之间的门顶寻找骑马的圣雅各像。侧墙有一处标记1722年的苦路站，把目光从正立面引向当年的游行路线。",
+    "visit": "先绕外墙观察，再看中殿是否开放，这样能区分圣雅各图像与苦路游行的标记。"
+  },
+  "igreja-de-sao-mamede": {
+    "name": "圣马梅德教堂",
+    "subtitle": "旧摩尔街区旁的彩绘拱顶",
+    "intro": "这座中世纪教堂紧邻旧摩尔街区，十六世纪大幅改建。",
+    "history": "人文学者安德烈·德雷森德曾任随堂神父。 进入堂内看到的装饰，则讲述了十七世纪的另一段历史。",
+    "features": "在中殿区分地毯般连续铺陈的彩砖与其他绘画纹样，再抬头观察1691年绘成的肋拱顶。",
+    "visit": "室内可能较暗，先让眼睛适应光线，再对照中殿各处纹样。"
+  },
+  "convento-dos-remedios": {
+    "name": "雷梅迪奥斯修道院",
+    "subtitle": "城墙外的音乐与考古",
+    "intro": "十六世纪，赤足加尔默罗会在埃武拉城墙外定居，教堂于1614年祝圣。",
+    "history": "修会解散后，市政府接收建筑和附属围地，后者成为公共墓园。",
+    "features": "分辨旧教堂、文化活动场地和墓园各自的边界。站在城墙外回望，更容易理解为什么1663年的战斗会波及这里。",
+    "visit": "先查展览或演出场次，墓园的开放时间不能用来推算文化空间的安排。"
+  },
+  "cromeleque-dos-almendres": {
+    "name": "阿尔门德雷斯巨石阵",
+    "subtitle": "在坡地上读懂石柱的排列",
+    "intro": "1964年，恩里克·莱奥诺尔·皮纳在地质测绘中识别出这处遗址。",
+    "history": "考古人员发现许多巨石已经倒伏；今天一些石柱的位置来自有记录的发掘与扶立。",
+    "features": "先看坡地上石柱之间的间距和分组，再近看一块石头。单独的阿尔门德雷斯立石在石阵东北约1.3公里处，是另一处地点。",
+    "visit": "要分别预留乡间交通与步行时间，离开城区前先核实通行状况。"
+  },
     'termas-romanas-de-evora':{name:'埃武拉罗马浴场遗址',subtitle:'隐藏在市政厅内的古罗马公共浴场',intro:'罗马浴场遗址位于埃武拉市政厅内的塞尔托里奥广场一带。这里能看到今日街道之下的古罗马城市遗存，了解古代公共浴场的供热与社交功能。',history:'1987 年，市政建筑旧区施工时发现了这处遗迹。遗址面积约 300 平方米，保留了古罗马埃武拉公共浴场的重要结构。',features:'重点辨认热浴或蒸汽室（laconicum）、供热区（praefurnium）及水池（natatio）的遗存；这些是受保护的考古设施，并非营业中的温泉浴场。',visit:'开放时建议安排 20–40 分钟，可与吉拉尔多广场、罗马神庙组成步行路线。'},
     'igreja-de-sao-vicente':{name:'埃武拉圣文森特教堂',subtitle:'与埃武拉殉道圣徒传说相连的街区教堂',intro:'圣文森特教堂是老城街巷中较少被游客注意的一站。教堂奉献对象所承载的地方宗教传统，以及建筑与街道的关系，值得在步行时细看。',history:'当地传统将教堂与文森特、萨宾娜、克里斯泰塔三位圣徒联系起来；人文主义者安德烈·德·雷森德曾传播这一传说，应将宗教传统与建筑可考的历史区分。',features:'观察教堂立面与窄街的衔接及建筑的街区尺度；内部装饰须以开放并允许参观为前提。',visit:'外观可安排 15–30 分钟，若内部开放可适当延长；之后可步行前往慈悲教堂或吉拉尔多广场。'},
     'jardim-publico-de-evora':{name:'埃武拉公共花园',subtitle:'浪漫主义园林、林荫步道与仿古遗迹',intro:'公共花园位于老城南部，为游客提供绿荫与休憩空间，并连接曼努埃尔王宫及圣方济各教堂。',history:'公共漫步花园于1863年在朱塞佩·奇纳蒂主持下建设，体现19世纪浪漫主义园林观念；和平橄榄树由市政府于1919年种植。',features:'留意林荫大道、刻意营造的仿古遗迹、成熟树木，以及通往旧王宫的景观视线。',visit:'建议安排30至60分钟轻松散步，并串联曼努埃尔王宫和邻近教堂。'},
@@ -48,6 +208,86 @@ export const heritageTranslations: Record<'en' | 'zh' | 'mwl', Record<string, He
     'igreja-de-santo-antao': {name:'圣安当教堂',subtitle:'矗立在吉拉尔多广场一端的教堂',intro:'圣安当教堂位于埃武拉主广场的一端，正立面成为广场空间最清晰的视觉终点之一。',history:'教堂与广场长期发展的宗教及公共生活相连，体现礼拜空间与日常城市活动之间的密切关系。',features:'可从喷泉附近观察正立面，并比较教堂与两侧拱廊建筑的比例。',visit:'外观和开放时的内部参观约需15至30分钟，入内条件可能随礼拜活动调整。'},
   },
   mwl: {
+  "teatro-garcia-de-resende": {
+    "name": "Teatro Garcia de Resende",
+    "subtitle": "Ua sala feita para ber i ser bisto",
+    "intro": "Ramalho Perdigão mandou assentar la purmeira piedra an 1881.",
+    "history": "Apuis de la sue muorte, la família Barahona acabou la obra. La companhia de l Teatro D. Maria II de Lisboua abriu l palco an 1892 i Ébora ganhou ua casa pa las peças de fora.",
+    "features": "De la plateia, ls camarotes puonen l público drento de l espetáculo. L cenógrafo Luigi Manini ajudou a pintar l pano de l palco.",
+    "visit": "Se bai antre, guarde l tiempo de la sesón. La praça dá ua parage corta antre Giraldo i la cidade alta."
+  },
+  "museu-do-relogio": {
+    "name": "Museu de l Relógio, polo de Ébora",
+    "subtitle": "Ua coleçon que ampeçou cun trés relógios parados",
+    "intro": "An 1972 António Tavares d’Almeida arrecebiu trés relógios de bolso stragados.",
+    "history": "L restauro juntou las peças dua coleçon abierta al público an 1995. L polo de Ébora abriu an 2011, apartado de l museu de Serpa.",
+    "features": "Compare un relógio de bolso cun outro d'ua sala. Mire adonde se dá cuorda, la posiçon de l mostrador i la caixa que guarda l mecanismo.",
+    "visit": "Junte l museu al camino antre l centro i la Porta de Alconchel. Dê tiempo als mecanismos pequeinhos."
+  },
+  "biblioteca-publica-de-evora": {
+    "name": "Biblioteca Pública de Ébora",
+    "subtitle": "Ls lhibros dun arcebispo al pie de l templo romano",
+    "intro": "Frei Manuel do Cenáculo fundou la biblioteca an 1805.",
+    "history": "L depósito legal, recebido zde 1931, fizo medrar ua coleçon cun mapas, música amprimida i lhibros de ls purmeiros tiempos de la amprensa.",
+    "features": "Mire las mesas de lheitura i las stantes. Muitos documentos pídense pul catálogo i nun stan amostra ne l corredor.",
+    "visit": "Besite purmeiro l largo i prepare la cunsulta documental cumo ua atividade a parte."
+  },
+  "palacio-barahona": {
+    "name": "Palácio Barahona",
+    "subtitle": "Ua casa de l seclo XIX al serbício de la justiça",
+    "intro": "La casa ye de ls anhos 1860.",
+    "history": "L Tribunal da Relação passou a oucupar la residencia: la fachada bé-se de la rue, anquanto las salas restauradas sírben als trabalhos de la justiça.",
+    "features": "Cumpare las bentanas i ls pisos culs de las casas bezinas. De l outro lhado de l largo puode ber la fachada antreira.",
+    "visit": "Junte la fachada cul Jardim Público i buolte a la Praça do Giraldo pula Rua da República."
+  },
+  "igreja-e-convento-de-santa-clara": {
+    "name": "Eigreija i Cumbento de Santa Clara",
+    "subtitle": "De l recato de las monjas pa la scuola",
+    "intro": "L bispo Vasco Perdigão fundou l cumbento ne l seclo XV ne l antigo Paço dos Falcões.",
+    "history": "Las monjas quedórun até 1903. Apuis houbo un uso militar i, zde 1951, un uso scolar.",
+    "features": "Procure ls sinais franciscanos nos portales de granito i las torres de ladriello furado. La rede abierta fai cuntraste cul muro de la clausura.",
+    "visit": "Prefira ua parage fuora de las horas de chegada i saída de ls alunos."
+  },
+  "igreja-do-salvador-do-mundo": {
+    "name": "Eigreija de l Salbador de l Mundo",
+    "subtitle": "Ler un cumbento polos restos",
+    "intro": "La eigreija abriu an 1610 nua parte de l palácio de ls Condes de Sortelha.",
+    "history": "An 1942 botórun abaixo grande parte de l cumbento pa abrir la Rua da Olivença i fazer ls correios.",
+    "features": "Cumpare la rue moderna cula torre medieval i l pequeinho claustro. Drento, se la puorta stá abierta, ls azulejos de ls altares lhembran panos indo-portugueses.",
+    "visit": "Mire purmeiro la mudança de las rues i ajunte ls azulejos se la eigreija abrir."
+  },
+  "igreja-de-sao-tiago": {
+    "name": "Eigreija de São Tiago",
+    "subtitle": "Un santo a cabalho por riba de l portal",
+    "intro": "La antiga colegiada real yá eisistie an 1302.",
+    "history": "Las obras de ls seclos XVI i XVII mudórun l edifício, mas quedórun l antigo presbitério i las ameias de gosto manuelino.",
+    "features": "Procure Santiago a cabalho antre las torres, por riba de la puorta. Na parede de l lhado, ua staçon de la Via Sacra de 1722 lembra l camino de la perciçon.",
+    "visit": "Ampece por fuora antes de ber se la nave stá abierta. Assi destingue l santo de las figuras de la perciçon."
+  },
+  "igreja-de-sao-mamede": {
+    "name": "Eigreija de São Mamede",
+    "subtitle": "Ua abóbada pintada al pie de la Mouraria",
+    "intro": "L templo medieval al pie de la Mouraria fui muito mudado ne l seclo XVI.",
+    "history": "L humanista André de Resende fui eilhi capelan. La decoraçon antrior cunta ua outra fase, la de l seclo XVII.",
+    "features": "Na nave destinga ls padrões repetidos de ls azulejos de tapete de las outras figuras. Lhebante ls uolhos pa la abóbada cun nerbios, pintada an 1691.",
+    "visit": "La lhuç de drento puode ser pouca. Spere un bocado antes de cumparar ls desenhos de la nave."
+  },
+  "convento-dos-remedios": {
+    "name": "Cumbento de ls Remédios",
+    "subtitle": "Música i arqueologie para alhá de las muralhas",
+    "intro": "Ls carmelitas descalços quedarun fuora de la muralha ne l seclo XVI.",
+    "history": "La sue eigreija fui cunsagrada an 1614. Apuis de la fin de las órdenas religiosas, l cumbento i la cerca passarun pa l munecípio; la cerca quedou cemitério público.",
+    "features": "Destinga la eigreija, ls spácios culturales i l cemitério. La posiçon fuora de la defesa ajuda a antender ls combates de 1663.",
+    "visit": "Scuolha purmeiro l cuncierto ó la sposiçon. L horário de l cemitério nun dá l de las atividades culturales."
+  },
+  "cromeleque-dos-almendres": {
+    "name": "Cromeleque de ls Almendres",
+    "subtitle": "Ler las piedras dispostas na ancosta",
+    "intro": "Henrique Leonor Pina reconhecéu l sítio an 1964 durante un trabalho de cartografie geológica.",
+    "history": "Muitos monólitos stabam caídos; la posiçon de bárias piedras de hoije resulta de scabaçones i de lhebantamientos documentados.",
+    "features": "Mire purmeiro ls grupos i ls spácios antre las piedras. L menir solico de ls Almendres queda noutro lhugar, a cerca de 1,3 km pa nordeste.",
+    "visit": "Separe l tiempo de l biaje rural de l de la caminhada. Cumpare l acésso antes de salir de la cidade."
+  },
     'termas-romanas-de-evora':{name:'Termas Romanas de Ébora',subtitle:'Banhos antigos por baixo de ls Paços de l Cunceilho',intro:'Las termas stán dientro de la Câmara Municipal de Ébora, ne l Largo do Sertório. Ls restos arqueológicos amostran ua parte de la cidade romana i la vida de ls banhos públicos.',history:'Ls restos fúrun descubiertos an 1987 durante obras ne l edifício municipal. L cun junto ten cerca de 300 metros quadrados i guarda marcas de ls banhos de l tiempo romano.',features:'Mire l laconicum, sala quente, l praefurnium, zona de calentar, i la natatio, piscina. Son ruínas arqueológicas, nun son banhos an funcionamento.',visit:'Guarde 20–40 minutos quando l acésso stá abierto; combine cul Largo do Giraldo i l Templo Romano.'},
     'igreja-de-sao-vicente':{name:'Eigreija de San Bicente de Ébora',subtitle:'Tradiçon de ls mártires ne las ruas antigas',intro:'La Eigreija de San Bicente ye un lhugar menos conhecido ne l centro stórico. La sua stória religiosa i la relaçon culas ruas dan outra mirada de Ébora.',history:'La tradiçon junta la eigreija a Bicente, Sabina i Cristeta, ls Mártires de Ébora. L humanista André de Resende ajudou a divulgar esta stória; ye preciso destinguir tradiçon i documentos de l edifício.',features:'Mire la fachada, la rua i la escala de la eigreija antre las casas. L antrior solo se puode mirar quando l acésso ye permitido.',visit:'Guarde 15–30 minutos pa l esterior i mais se la eigreija stiver abierta; siga pa la Misericórdia ou l Largo do Giraldo.'},
     'jardim-publico-de-evora':{name:'Jardim Público de Ébora',subtitle:'Caminhos románticos, árboles i ruínas fingidas',intro:'L Jardim Público dá sombra i descanso na parte sul de l centro stórico. Ls caminhos lhigan l Palácio de Dom Manuel a la Eigreija de São Francisco.',history:'L Passeio Público começou an 1863, cun direçon de Giuseppe Cinatti. La Oliveira de la Paz fui plantada pul município an 1919.',features:'Mire las alamedas, las ruínas fingidas, ls árboles i las bistas pal palácio.',visit:'Guarde 30 a 60 minutos pa un passeio tranquilo cul palácio i la eigreija.'},

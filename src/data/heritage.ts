@@ -19,7 +19,7 @@ export type HeritagePlace = {
   image?: string;
 };
 
-export const heritagePlaces: HeritagePlace[] = [
+const places: HeritagePlace[] = [
   {
     slug:'termas-romanas-de-evora',name:'Termas Romanas de Évora',subtitle:'Banhos públicos da cidade romana sob os Paços do Concelho',
     introduction:'As Termas Romanas encontram-se no interior do edifício da Câmara Municipal de Évora, no Largo do Sertório. Este sítio arqueológico permite descobrir uma parte da cidade romana que não se vê a partir das ruas e compreender como o banho público fazia parte da vida urbana.',
@@ -345,4 +345,402 @@ export const heritagePlaces: HeritagePlace[] = [
     faq: [{question:'Onde fica a Igreja de Santo Antão?',answer:'Numa das extremidades da Praça do Giraldo, no coração do centro histórico.'},{question:'É possível visitá-la com a Praça do Giraldo?',answer:'Sim. A igreja e a praça formam uma visita conjunta natural a pé.'}],
     source: 'https://www.visitportugal.com/pt-pt/content/igreja-de-santo-antao-evora', mapQuery: 'Igreja de Santo Antão, Praça do Giraldo, Évora, Portugal', image: '/heritage/igreja-de-santo-antao.jpg',
   },
+{
+  "slug": "teatro-garcia-de-resende",
+  "name": "Teatro Garcia de Resende",
+  "subtitle": "Uma sala desenhada para ver e ser visto",
+  "introduction": "A primeira pedra foi lançada em 1881 por iniciativa de Ramalho Perdigão.",
+  "history": "A família Barahona prosseguiu a obra após a sua morte. Quando a companhia do Teatro D. Maria II abriu o palco em 1892, a cidade ganhou um lugar para receber espetáculos de Lisboa.",
+  "architecture": "Da plateia, a sucessão de camarotes enquadra o público como parte do espetáculo. O cenógrafo Luigi Manini colaborou no pano de boca.",
+  "visit": "Reserve a visita ao interior para uma sessão anunciada; a praça permite uma paragem breve entre Giraldo e as ruas da cidade alta.",
+  "observe": [
+    "Da plateia, a sucessão de camarotes enquadra o público como parte do espetáculo.",
+    "O cenógrafo Luigi Manini colaborou no pano de boca."
+  ],
+  "management": "O Centro Dramático de Évora (CENDREV) gere o teatro. Consulte a programação para distinguir visita, ensaio e espetáculo.",
+  "route": [
+    "Parta da Praça do Giraldo e suba pela Rua Nova até à praça do teatro.",
+    "Percorra a fachada até à bilheteira e veja se a sessão inclui acesso à sala."
+  ],
+  "photography": "Fotografe apenas a partir dos espaços autorizados e confirme a permissão para imagens interiores.",
+  "access": "Praça Joaquim António de Aguiar, Évora, Portugal",
+  "hours": "Confirme o horário da sessão com a organização.",
+  "price": "Peça ao organizador a tarifa da sessão escolhida.",
+  "faq": [
+    {
+      "question": "A bilheteira dá acesso livre à sala?",
+      "answer": "Passe primeiro pela bilheteira. Uma porta aberta para venda de bilhetes não garante que se possa entrar no auditório."
+    },
+    {
+      "question": "De onde começo a caminhada?",
+      "answer": "Parta da Praça do Giraldo e suba pela Rua Nova até à praça do teatro."
+    },
+    {
+      "question": "O que merece uma observação demorada?",
+      "answer": "Da plateia, a sucessão de camarotes enquadra o público como parte do espetáculo. O cenógrafo Luigi Manini colaborou no pano de boca."
+    }
+  ],
+  "source": "https://www.cm-evora.pt/locais/teatro-garcia-de-resende/",
+  "mapQuery": "Teatro Garcia de Resende, Praça Joaquim António de Aguiar, Évora, Portugal",
+  "image": "/heritage/teatro-garcia-de-resende.jpg"
+},
+{
+  "slug": "museu-do-relogio",
+  "name": "Museu do Relógio, polo de Évora",
+  "subtitle": "Uma coleção nascida de três relógios parados",
+  "introduction": "Em 1972 António Tavares d’Almeida herdou três relógios de bolso avariados.",
+  "history": "Restaurar mecanismos passou a ser o fio da coleção, aberta ao público em 1995. O polo eborense surgiu em 2011, distinto do museu de Serpa.",
+  "architecture": "Compare a escala de um relógio de bolso com a de um relógio doméstico. Repare onde se dá corda, como se lê a hora e que partes ficam protegidas pela caixa.",
+  "visit": "Inclua o museu no caminho entre o centro e a Porta de Alconchel; reserve tempo para comparar mecanismos pequenos.",
+  "observe": [
+    "Compare a escala de um relógio de bolso com a de um relógio doméstico.",
+    "Repare onde se dá corda, como se lê a hora e que partes ficam protegidas pela caixa."
+  ],
+  "management": "O Museu do Relógio organiza o acesso e o restauro das peças com os seus relojoeiros. Confirme o horário do polo de Évora.",
+  "route": [
+    "Da Praça do Giraldo entre na Rua de Serpa Pinto e pare no nº 6.",
+    "Procure a entrada do polo de Évora no Palácio do Barrocal e siga o percurso das vitrinas."
+  ],
+  "photography": "Fotografe apenas a partir dos espaços autorizados e confirme a permissão para imagens interiores.",
+  "access": "Rua de Serpa Pinto 6, 7000-505, Évora, Portugal",
+  "hours": "Consulte a instituição antes de se deslocar.",
+  "price": "Consulte as condições da visita no local.",
+  "faq": [
+    {
+      "question": "Serpa e Évora têm a mesma entrada?",
+      "answer": "Não. Confirme no bilhete ou na reserva qual o polo escolhido antes de viajar."
+    },
+    {
+      "question": "De onde começo a caminhada?",
+      "answer": "Da Praça do Giraldo entre na Rua de Serpa Pinto e pare no nº 6."
+    },
+    {
+      "question": "O que merece uma observação demorada?",
+      "answer": "Compare a escala de um relógio de bolso com a de um relógio doméstico. Repare onde se dá corda, como se lê a hora e que partes ficam protegidas pela caixa."
+    }
+  ],
+  "source": "https://www.cm-evora.pt/locais/museu-do-relogio/",
+  "mapQuery": "Museu do Relógio, polo de Évora, Rua de Serpa Pinto 6, 7000-505, Évora, Portugal",
+  "image": "/heritage/museu-do-relogio.jpg"
+},
+{
+  "slug": "biblioteca-publica-de-evora",
+  "name": "Biblioteca Pública de Évora",
+  "subtitle": "A coleção de um arcebispo ao lado do templo romano",
+  "introduction": "Frei Manuel do Cenáculo fundou a biblioteca em 1805.",
+  "history": "O depósito legal, recebido desde 1931, continua a ampliar um acervo em que mapas e música impressa convivem com livros dos primeiros tempos da imprensa.",
+  "architecture": "Observe a relação entre as mesas de leitura e as estantes. Uma sala de consulta dá acesso controlado aos documentos, que nem sempre estão em exposição.",
+  "visit": "Faça primeiro a visita à praça e trate a consulta documental como uma atividade com preparação própria.",
+  "observe": [
+    "Observe a relação entre as mesas de leitura e as estantes.",
+    "Uma sala de consulta dá acesso controlado aos documentos, que nem sempre estão em exposição."
+  ],
+  "management": "A Biblioteca Pública de Évora integra a Biblioteca Nacional de Portugal. Os serviços de leitura orientam o pedido de obras e a consulta de fundos especiais.",
+  "route": [
+    "Do Templo Romano atravesse o Largo do Conde de Vila Flor para a biblioteca.",
+    "Na receção distinga acesso à leitura, exposição e consulta de reservados."
+  ],
+  "photography": "Fotografe apenas a partir dos espaços autorizados e confirme a permissão para imagens interiores.",
+  "access": "Largo do Conde de Vila Flor, Évora, Portugal",
+  "hours": "Consulte a instituição antes de se deslocar.",
+  "price": "Consulte as condições da visita no local.",
+  "faq": [
+    {
+      "question": "Posso folhear livremente um incunábulo?",
+      "answer": "Peça informação sobre o exemplar e as condições de consulta. A preservação pode exigir autorização ou um substituto digital."
+    },
+    {
+      "question": "De onde começo a caminhada?",
+      "answer": "Do Templo Romano atravesse o Largo do Conde de Vila Flor para a biblioteca."
+    },
+    {
+      "question": "O que merece uma observação demorada?",
+      "answer": "Observe a relação entre as mesas de leitura e as estantes. Uma sala de consulta dá acesso controlado aos documentos, que nem sempre estão em exposição."
+    }
+  ],
+  "source": "https://www.cm-evora.pt/locais/biblioteca-publica-de-evora/",
+  "mapQuery": "Biblioteca Pública de Évora, Largo do Conde de Vila Flor, Évora, Portugal",
+  "image": "/heritage/biblioteca-publica-de-evora.jpg"
+},
+{
+  "slug": "palacio-barahona",
+  "name": "Palácio Barahona",
+  "subtitle": "Uma residência oitocentista ao serviço da justiça",
+  "introduction": "A casa remonta à década de 1860.",
+  "history": "A passagem de residência representativa a sede do Tribunal da Relação alterou a relação com a cidade: a fachada continua legível da rua, mas as salas restauradas fazem parte de um local de trabalho.",
+  "architecture": "Compare a escala das janelas e a composição dos pisos com as casas contíguas. Use o lado oposto do largo para enquadrar o edifício inteiro.",
+  "visit": "Combine a observação da fachada com o Jardim Público e regresse à Praça do Giraldo pela Rua da República.",
+  "observe": [
+    "Compare a escala das janelas e a composição dos pisos com as casas contíguas.",
+    "Use o lado oposto do largo para enquadrar o edifício inteiro."
+  ],
+  "management": "O Tribunal da Relação de Évora ocupa o palácio. O município identifica a Fidelidade como proprietária; entrar para tratar de assuntos judiciais e visitar o património são acessos distintos.",
+  "route": [
+    "Da Praça do Giraldo desça a Rua da República até aos números 141–143.",
+    "Pare em frente à fachada do tribunal, deixando livres escadas e portas."
+  ],
+  "photography": "Fotografe apenas a partir dos espaços autorizados e confirme a permissão para imagens interiores.",
+  "access": "Rua da República 141–143, Évora, Portugal",
+  "hours": "Observe o exterior a partir do espaço público; verifique a autorização para entrar.",
+  "price": "A observação a partir da via pública é livre.",
+  "faq": [
+    {
+      "question": "É preciso entrar no tribunal para ver o palácio?",
+      "answer": "A composição exterior é visível do largo. Só conte com interiores quando existir uma visita expressamente autorizada."
+    },
+    {
+      "question": "De onde começo a caminhada?",
+      "answer": "Da Praça do Giraldo desça a Rua da República até aos números 141–143."
+    },
+    {
+      "question": "O que merece uma observação demorada?",
+      "answer": "Compare a escala das janelas e a composição dos pisos com as casas contíguas. Use o lado oposto do largo para enquadrar o edifício inteiro."
+    }
+  ],
+  "source": "https://www.cm-evora.pt/locais/palacio-barahona/",
+  "mapQuery": "Palácio Barahona, Rua da República 141–143, Évora, Portugal",
+  "image": "/heritage/palacio-barahona.jpg"
+},
+{
+  "slug": "igreja-e-convento-de-santa-clara",
+  "name": "Igreja e Convento de Santa Clara",
+  "subtitle": "Da clausura à sala de aula",
+  "introduction": "O bispo Vasco Perdigão fundou o convento no século XV sobre o antigo Paço dos Falcões.",
+  "history": "A comunidade permaneceu até 1903. Seguiram-se usos militares e, desde 1951, escolares.",
+  "architecture": "Procure os portais de granito com símbolos franciscanos e as torres de tijolo vazado. O desenho aberto destas últimas contrasta com as paredes fechadas da clausura.",
+  "visit": "Prefira uma paragem exterior fora da entrada e saída dos alunos.",
+  "observe": [
+    "Procure os portais de granito com símbolos franciscanos e as torres de tijolo vazado.",
+    "O desenho aberto destas últimas contrasta com as paredes fechadas da clausura."
+  ],
+  "management": "O antigo convento acolhe a Escola Básica de Santa Clara. O recinto escolar tem acesso controlado; a entrada da igreja é independente das aulas.",
+  "route": [
+    "Da Praça do Giraldo siga pela Rua de Serpa Pinto até ao nº 107.",
+    "Observe os portais do passeio e contorne apenas o perímetro público."
+  ],
+  "photography": "Fotografe apenas a partir dos espaços autorizados e confirme a permissão para imagens interiores.",
+  "access": "Rua de Serpa Pinto 107, 7000-537, Évora, Portugal",
+  "hours": "Observe o exterior a partir do espaço público; verifique a autorização para entrar.",
+  "price": "A observação a partir da via pública é livre.",
+  "faq": [
+    {
+      "question": "O claustro é uma passagem entre ruas?",
+      "answer": "Não use o recinto escolar como atalho. O exterior da igreja pode ser visto sem atravessar a escola."
+    },
+    {
+      "question": "De onde começo a caminhada?",
+      "answer": "Da Praça do Giraldo siga pela Rua de Serpa Pinto até ao nº 107."
+    },
+    {
+      "question": "O que merece uma observação demorada?",
+      "answer": "Procure os portais de granito com símbolos franciscanos e as torres de tijolo vazado. O desenho aberto destas últimas contrasta com as paredes fechadas da clausura."
+    }
+  ],
+  "source": "https://www.cm-evora.pt/locais/igreja-e-convento-de-santa-clara/",
+  "mapQuery": "Igreja e Convento de Santa Clara, Rua de Serpa Pinto 107, 7000-537, Évora, Portugal",
+  "image": "/heritage/igreja-e-convento-de-santa-clara.jpg"
+},
+{
+  "slug": "igreja-do-salvador-do-mundo",
+  "name": "Igreja do Salvador do Mundo",
+  "subtitle": "Um convento lido pelos seus fragmentos",
+  "introduction": "A igreja abriu em 1610 numa parte do antigo palácio dos Condes de Sortelha.",
+  "history": "A demolição de grande parte do convento em 1942 permitiu abrir a Rua da Olivença e construir o edifício dos correios.",
+  "architecture": "Compare o traçado da rua moderna com a torre medieval e o pequeno claustro sobrevivente. No interior da igreja, quando acessível, os frontais de altar em azulejo evocam tecidos indo-portugueses.",
+  "visit": "Leia primeiro a transformação urbana no exterior; se o templo abrir, acrescente os painéis de azulejos à visita.",
+  "observe": [
+    "Compare o traçado da rua moderna com a torre medieval e o pequeno claustro sobrevivente.",
+    "No interior da igreja, quando acessível, os frontais de altar em azulejo evocam tecidos indo-portugueses."
+  ],
+  "management": "A Câmara documenta o conjunto e remete a informação patrimonial para os serviços culturais do Alentejo. Verifique o acesso no templo antes de contar com a visita aos azulejos.",
+  "route": [
+    "Parta dos Paços do Concelho na Praça do Sertório e procure a igreja do Salvador.",
+    "Siga até à Rua da Olivença e localize os correios para perceber o espaço perdido do convento."
+  ],
+  "photography": "Fotografe apenas a partir dos espaços autorizados e confirme a permissão para imagens interiores.",
+  "access": "Rua do Salvador 2, 7000-509, Évora, Portugal",
+  "hours": "Observe o exterior a partir do espaço público; verifique a autorização para entrar.",
+  "price": "A observação a partir da via pública é livre.",
+  "faq": [
+    {
+      "question": "Porque aparecem os correios neste percurso?",
+      "answer": "O edifício e a nova rua ocuparam parte do espaço conventual após as demolições do século XX."
+    },
+    {
+      "question": "De onde começo a caminhada?",
+      "answer": "Parta dos Paços do Concelho na Praça do Sertório e procure a igreja do Salvador."
+    },
+    {
+      "question": "O que merece uma observação demorada?",
+      "answer": "Compare o traçado da rua moderna com a torre medieval e o pequeno claustro sobrevivente. No interior da igreja, quando acessível, os frontais de altar em azulejo evocam tecidos indo-portugueses."
+    }
+  ],
+  "source": "https://www.cm-evora.pt/locais/igreja-do-salvador-do-mundo/",
+  "mapQuery": "Igreja do Salvador do Mundo, Rua do Salvador 2, 7000-509, Évora, Portugal",
+  "image": "/heritage/igreja-do-salvador-do-mundo.jpg"
+},
+{
+  "slug": "igreja-de-sao-tiago",
+  "name": "Igreja de São Tiago",
+  "subtitle": "Um cavaleiro acima do portal",
+  "introduction": "A antiga colegiada real já existia em 1302.",
+  "history": "Campanhas dos séculos XVI e XVII mudaram profundamente o edifício sem apagar o presbitério primitivo nem as ameias chanfradas de gosto manuelino.",
+  "architecture": "Procure a imagem equestre do santo acima do portal entre as torres. Na lateral, a estação da Via Sacra datada de 1722 desloca a atenção da fachada para o percurso processional.",
+  "visit": "Comece pelo exterior antes de verificar se a nave está aberta; assim distingue as imagens associadas ao santo e à procissão.",
+  "observe": [
+    "Procure a imagem equestre do santo acima do portal entre as torres.",
+    "Na lateral, a estação da Via Sacra datada de 1722 desloca a atenção da fachada para o percurso processional."
+  ],
+  "management": "O inventário municipal identifica a antiga função paroquial e colegial. Os horários litúrgicos e a permissão para fotografar são definidos no templo.",
+  "route": [
+    "Do Largo do Conde de Vila Flor siga para o Largo de S. Tiago.",
+    "Recue para ler o frontão e siga a parede lateral pelo passeio até à estação da Via Sacra."
+  ],
+  "photography": "Fotografe apenas a partir dos espaços autorizados e confirme a permissão para imagens interiores.",
+  "access": "Largo de S. Tiago, 7000-509, Évora, Portugal",
+  "hours": "Observe o exterior a partir do espaço público; verifique a autorização para entrar.",
+  "price": "A observação a partir da via pública é livre.",
+  "faq": [
+    {
+      "question": "Onde se vê a estação da Via Sacra?",
+      "answer": "Procure-a na parede lateral; a imagem de Santiago fica noutra posição, no frontão da fachada."
+    },
+    {
+      "question": "De onde começo a caminhada?",
+      "answer": "Do Largo do Conde de Vila Flor siga para o Largo de S. Tiago."
+    },
+    {
+      "question": "O que merece uma observação demorada?",
+      "answer": "Procure a imagem equestre do santo acima do portal entre as torres. Na lateral, a estação da Via Sacra datada de 1722 desloca a atenção da fachada para o percurso processional."
+    }
+  ],
+  "source": "https://www.cm-evora.pt/locais/igreja-de-sao-tiago/",
+  "mapQuery": "Igreja de São Tiago, Largo de S. Tiago, 7000-509, Évora, Portugal",
+  "image": "/heritage/igreja-de-sao-tiago.jpg"
+},
+{
+  "slug": "igreja-de-sao-mamede",
+  "name": "Igreja de São Mamede",
+  "subtitle": "Uma abóbada pintada junto à antiga Mouraria",
+  "introduction": "O templo medieval, vizinho da Mouraria, foi profundamente remodelado no século XVI.",
+  "history": "O humanista André de Resende foi aqui capelão. A decoração que hoje se vê conta outra etapa da história, a do século XVII.",
+  "architecture": "Na nave, distinga os padrões repetidos dos azulejos de tapete das figuras dos restantes painéis. Levante o olhar para a abóbada nervurada pintada em 1691.",
+  "visit": "A luz do interior pode ser baixa; deixe os olhos adaptar-se antes de comparar os motivos da nave.",
+  "observe": [
+    "Na nave, distinga os padrões repetidos dos azulejos de tapete das figuras dos restantes painéis.",
+    "Levante o olhar para a abóbada nervurada pintada em 1691."
+  ],
+  "management": "A paróquia de São Mamede usa o templo para o culto. As visitas interiores dependem da abertura e das celebrações paroquiais.",
+  "route": [
+    "Parta da zona da Mouraria e siga as indicações para o Rua das Alcaçarias 1.",
+    "Observe a implantação a partir do largo e, se a porta estiver aberta, avance pela nave até ver a abóbada."
+  ],
+  "photography": "Fotografe apenas a partir dos espaços autorizados e confirme a permissão para imagens interiores.",
+  "access": "Rua das Alcaçarias 1, 7000-138, Évora, Portugal",
+  "hours": "Observe o exterior a partir do espaço público; verifique a autorização para entrar.",
+  "price": "A observação a partir da via pública é livre.",
+  "faq": [
+    {
+      "question": "Os azulejos e a abóbada pertencem à igreja medieval?",
+      "answer": "A fundação é medieval, mas a decoração descrita pertence ao século XVII."
+    },
+    {
+      "question": "De onde começo a caminhada?",
+      "answer": "Parta da zona da Mouraria e siga as indicações para o Rua das Alcaçarias 1."
+    },
+    {
+      "question": "O que merece uma observação demorada?",
+      "answer": "Na nave, distinga os padrões repetidos dos azulejos de tapete das figuras dos restantes painéis. Levante o olhar para a abóbada nervurada pintada em 1691."
+    }
+  ],
+  "source": "https://www.cm-evora.pt/locais/igreja-de-sao-mamede/",
+  "mapQuery": "Igreja de São Mamede, Rua das Alcaçarias 1, 7000-138, Évora, Portugal",
+  "image": "/heritage/igreja-de-sao-mamede.jpg"
+},
+{
+  "slug": "convento-dos-remedios",
+  "name": "Convento dos Remédios",
+  "subtitle": "Música e arqueologia além das muralhas",
+  "introduction": "Os Carmelitas Descalços instalaram-se fora da muralha fernandina no século XVI.",
+  "history": "A igreja foi consagrada em 1614. Depois da extinção das ordens, convento e cerca passaram para o município e a cerca tornou-se cemitério público.",
+  "architecture": "Observe a separação entre igreja, espaços culturais e cemitério. A implantação extra-muros ajuda a explicar o envolvimento do edifício nos combates de 1663.",
+  "visit": "Escolha primeiro o evento ou exposição; o horário do cemitério não indica o horário cultural.",
+  "observe": [
+    "Observe a separação entre igreja, espaços culturais e cemitério.",
+    "A implantação extra-muros ajuda a explicar o envolvimento do edifício nos combates de 1663."
+  ],
+  "management": "A Câmara Municipal recuperou o conjunto e instalou serviços de arqueologia e exposições. A associação Eborae Mvsica desenvolve atividade musical na antiga igreja.",
+  "route": [
+    "Atravesse a Porta de Alconchel e procure a travessia pedonal para a Avenida de São Sebastião.",
+    "Siga até à entrada sinalizada do convento; use o programa afixado para escolher exposição ou concerto."
+  ],
+  "photography": "Fotografe apenas a partir dos espaços autorizados e confirme a permissão para imagens interiores.",
+  "access": "Avenida de São Sebastião, Évora, Portugal",
+  "hours": "Consulte a instituição antes de se deslocar.",
+  "price": "Consulte as condições da visita no local.",
+  "faq": [
+    {
+      "question": "O concerto e o cemitério têm o mesmo percurso?",
+      "answer": "Siga a entrada indicada pela organização. O cemitério é um espaço distinto e exige reserva e silêncio."
+    },
+    {
+      "question": "De onde começo a caminhada?",
+      "answer": "Atravesse a Porta de Alconchel e procure a travessia pedonal para a Avenida de São Sebastião."
+    },
+    {
+      "question": "O que merece uma observação demorada?",
+      "answer": "Observe a separação entre igreja, espaços culturais e cemitério. A implantação extra-muros ajuda a explicar o envolvimento do edifício nos combates de 1663."
+    }
+  ],
+  "source": "https://www.cm-evora.pt/locais/convento-dos-remedios/",
+  "mapQuery": "Convento dos Remédios, Avenida de São Sebastião, Évora, Portugal",
+  "image": "/heritage/convento-dos-remedios.jpg"
+},
+{
+  "slug": "cromeleque-dos-almendres",
+  "name": "Cromeleque dos Almendres",
+  "subtitle": "Ler a disposição das pedras numa encosta",
+  "introduction": "Henrique Leonor Pina identificou o conjunto em 1964 durante trabalhos de cartografia geológica.",
+  "history": "Os investigadores encontraram muitos monólitos tombados; a posição atual de várias pedras resulta de escavações e reerguimentos documentados.",
+  "architecture": "Olhe primeiro para os intervalos e agrupamentos no terreno e só depois para cada pedra. O menir isolado dos Almendres fica noutro ponto, cerca de 1,3 km a nordeste do recinto.",
+  "visit": "Separe a deslocação rural do tempo de caminhada. Confirme a situação do acesso antes de sair da cidade.",
+  "observe": [
+    "Olhe primeiro para os intervalos e agrupamentos no terreno e só depois para cada pedra.",
+    "O menir isolado dos Almendres fica noutro ponto, cerca de 1,3 km a nordeste do recinto."
+  ],
+  "management": "O município divulga o sítio e os condicionamentos do acesso através dos serviços de turismo. Respeite a sinalização de conservação e os limites de propriedade.",
+  "route": [
+    "Chegue à zona de Guadalupe e confirme o acesso rural ao cromeleque antes de seguir para o início do percurso autorizado.",
+    "Percorra a pé o limite marcado do recinto. Regresse pelo mesmo acesso, sem abrir atalhos sobre propriedade rural."
+  ],
+  "photography": "Escolha uma vista lateral permitida para mostrar o declive e os intervalos entre os monólitos.",
+  "access": "Herdade dos Almendres, Nossa Senhora da Tourega, Évora, Portugal",
+  "hours": "Consulte a instituição antes de se deslocar.",
+  "price": "Consulte as condições da visita no local.",
+  "faq": [
+    {
+      "question": "O menir isolado fica no centro do recinto?",
+      "answer": "Não. A ficha municipal distingue o menir a nordeste do grupo de pedras do cromeleque."
+    },
+    {
+      "question": "De onde começo a caminhada?",
+      "answer": "Chegue à zona de Guadalupe e confirme o acesso rural ao cromeleque antes de seguir para o início do percurso autorizado."
+    },
+    {
+      "question": "O que merece uma observação demorada?",
+      "answer": "Olhe primeiro para os intervalos e agrupamentos no terreno e só depois para cada pedra. O menir isolado dos Almendres fica noutro ponto, cerca de 1,3 km a nordeste do recinto."
+    }
+  ],
+  "source": "https://www.cm-evora.pt/locais/cromeleque-dos-almendres/",
+  "mapQuery": "Cromeleque dos Almendres, Herdade dos Almendres, Nossa Senhora da Tourega, Évora, Portugal",
+  "image": "/heritage/cromeleque-dos-almendres.jpg"
+},
 ];
+
+export const heritagePlaces = places.map(place => ({
+  ...place,
+  faq: place.faq.length >= 3 ? place.faq : [
+    ...place.faq,
+    { question: 'Que pormenores devo procurar no local?', answer: place.observe.join(' · ') },
+  ],
+}));
