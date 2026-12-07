@@ -55,9 +55,21 @@ export default async function HeritagePage({ params }: { params: Promise<{locale
   if (locale === 'en' || locale === 'zh' || locale === 'mwl') {
     const tr = heritageTranslations[locale][slug];
     const deep = heritageDeepTranslations[locale][slug];
+    const translatedJsonLd = {
+      '@context': 'https://schema.org',
+      '@type': 'TouristAttraction',
+      name: tr.name,
+      description: tr.intro,
+      inLanguage: locale === 'zh' ? 'zh-CN' : locale,
+      url,
+      address: { '@type': 'PostalAddress', addressLocality: 'Évora', addressRegion: 'Alentejo', addressCountry: 'PT' },
+      hasMap: mapUrl,
+      isPartOf: { '@type': 'Place', name: 'Centro Histórico de Évora', url: `${siteConfig.baseUrl}/pt` },
+    };
     const l = labelSets[locale];
     const labels = {back:l[0], heritage:l[1], map:l[2], practical:l[3], discover:l[4], management:l[5], history:l[6], features:l[7], observe:l[8], access:l[9], hours:l[10], price:l[11], visit:l[12], route:l[13], photo:l[14], faq:l[15], sources:l[16], mapLink:l[17], source:l[18], nearby:l[19], caption:l[20]};
     return <><Header solid/><main className="pt-16" style={{color:'var(--text-primary)',background:'var(--bg-primary)'}}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(translatedJsonLd).replace(/</g, '\\u003c') }} />
       <section className="py-16 px-4 sm:px-6" style={{background:'var(--bg-secondary)'}}><div className="max-w-5xl mx-auto">
         <a href={`/${locale}#patrimonio`} className="text-sm hover:underline" style={{color:'var(--accent)'}}>{labels.back}</a>
         <p className="mt-8 text-sm uppercase tracking-widest" style={{color:'var(--accent)'}}>{labels.heritage}</p>

@@ -17,23 +17,15 @@ export const localeMeta: Record<
 
 export const DEFAULT_LOCALE: SiteLocale = 'pt';
 
-// 域名单点解析：部署时可通过环境变量 CURRENT_SITE_DOMAIN 覆盖（不写死），
-// 未设置时回退到默认正式域名。避免 canonical / hreflang / OG / JSON-LD 指向错误站点。
+// 生产站点始终使用唯一的 www 规范主机名。
+// 不允许部署环境变量改变 canonical / hreflang / sitemap 的公开域名。
 const DEFAULT_DOMAIN = 'www.centrohistoricodeevora.com';
-
-function resolveBaseUrl(): string {
-  const candidate =
-    typeof window === 'undefined' && typeof process !== 'undefined' && process.env?.CURRENT_SITE_DOMAIN
-      ? String(process.env.CURRENT_SITE_DOMAIN)
-      : '';
-  const clean = candidate.replace(/^https?:\/\//, '').replace(/\/+$/, '');
-  return `https://${clean || DEFAULT_DOMAIN}`;
-}
+const CANONICAL_BASE_URL = `https://${DEFAULT_DOMAIN}`;
 
 export const siteConfig = {
   name: 'Centro Histórico de Évora',
   domain: DEFAULT_DOMAIN,
-  baseUrl: resolveBaseUrl(),
+  baseUrl: CANONICAL_BASE_URL,
   // 归属层级：景点 → 城市 → 省/大区 → 国家
   city: 'Évora',
   region: 'Alentejo',
