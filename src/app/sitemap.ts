@@ -33,7 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   for (const route of GUIDE_ROUTES) {
     const languages = { pt: localeHome('pt') + route, en: localeHome('en') + route, 'zh-CN': localeHome('zh') + route, mwl: localeHome('mwl') + route, 'x-default': localeHome('pt') + route };
-    for (const locale of LOCALES) sitemap.push({ url: localeHome(locale) + route, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8, alternates: { languages } });
+    for (const locale of LOCALES) sitemap.push({ url: localeHome(locale) + route, lastModified: new Date(siteConfig.lastUpdated), changeFrequency: 'monthly', priority: 0.8, alternates: { languages } });
   }
 
   return sitemap;
